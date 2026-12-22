@@ -19,7 +19,7 @@ Recetario familiar en formato **PWA (Progressive Web App)**, adaptado a móvil, 
 
 La aplicación está preparada con **rutas relativas**, por lo que puede publicarse en:
 
-**https://braugilabert.github.io/Recetario/**
+**[https://braugilabert.github.io/Recetario/](https://braugilabert.github.io/App-Recetario/)**
 
 1. Copia **todo el contenido** de esta carpeta (incluida la carpeta `paginas/`) a la **raíz de la rama** que publiques en GitHub Pages del repositorio `Recetario`.
 2. En el repositorio, abre **Settings → Pages**.
