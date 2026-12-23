@@ -13,9 +13,12 @@ Así se ve la aplicación al consultar los entrantes:
 ## Funciones
 
 - **117 recetas** distribuidas en **Entrantes**, **Platos principales** y **Postres**.
-- Buscador por **nombre** o **ingredientes** (ignora mayúsculas y tildes).
+- Buscador por **nombre**, **ingredientes** o **autor/a** (ignora mayúsculas y tildes).
 - Al buscar por ingredientes, puedes escribir varios separados por comas, por ejemplo `pollo, arroz`. La búsqueda exige que aparezcan todos.
+- Filtro por categoría o por todas las recetas, orden alfabético y favoritos guardados en el dispositivo.
+- Vista móvil o de ordenador y ampliación recordada entre recetas.
 - Vista de las páginas originales, incluidas las continuaciones de recetas de varias páginas.
+- Aviso para actualizar la aplicación cuando hay una versión nueva.
 - Instalación en la pantalla de inicio mediante el manifiesto web.
 - Consulta sin conexión después de que el navegador haya guardado los recursos en caché.
 
