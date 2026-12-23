@@ -1,82 +1,76 @@
 # Recetas de nuestra familia 🍲
 
-Recetario familiar en formato **PWA (Progressive Web App)**, adaptado a móvil, con las páginas originales del recetario y la fotografía de portada como icono.
+**Platos que nos acompañan**, reunidos en un recetario familiar para consultar desde el móvil o el ordenador. La aplicación conserva las páginas ilustradas del libro y permite encontrar recetas por nombre, ingredientes o autoría.
 
-## Previsualización
+**[Abrir el recetario](https://braugilabert.github.io/App-Recetario/)**
 
-Así se ve la aplicación al consultar los entrantes:
+## Un vistazo a la aplicación
 
-**Vista de ordenador**
+**En el ordenador**
 
-<img src="previsualizaciones/app-entrantes.png" alt="Vista de ordenador del recetario con búsqueda, favoritos y lista de entrantes" width="800">
+<img src="previsualizaciones/app-entrantes.png" alt="Vista de ordenador con el buscador, los favoritos y la lista de entrantes" width="800">
 
-**Vista de móvil**
+**En el móvil**
 
-<img src="previsualizaciones/app-movil.png" alt="Vista móvil del recetario con búsqueda, favoritos y lista de entrantes" width="360">
+<img src="previsualizaciones/app-movil.png" alt="Vista móvil con el buscador, los favoritos y la lista de entrantes" width="360">
 
-[Abre el recetario](https://braugilabert.github.io/App-Recetario/)
+## Qué puedes hacer
 
-## Funciones
+- **Explorar 117 recetas** de entrantes, platos principales y postres, o elegir **Todas** para buscar en el recetario completo.
+- **Buscar por nombre, ingredientes o autor/a**, sin preocuparte por las tildes o las mayúsculas. Para combinar ingredientes, escríbelos separados por comas, por ejemplo `pollo, arroz`; se mostrarán las recetas que contengan todos.
+- **Guardar favoritos** con la estrella y mostrarlos con el filtro **Solo favoritos**. También puedes ordenar las recetas alfabéticamente.
+- **Leer las páginas del libro** y ampliarlas con los controles de la receta. El nivel de ampliación se recuerda para la próxima vez.
+- **Elegir la vista de móvil u ordenador** desde la propia aplicación. La elección también se guarda en el dispositivo.
+- **Instalar la aplicación** y consultar el contenido sin conexión después de que se haya descargado en la caché del navegador.
 
-- **117 recetas** distribuidas en **Entrantes**, **Platos principales** y **Postres**.
-- Buscador por **nombre**, **ingredientes** o **autor/a** (ignora mayúsculas y tildes).
-- Al buscar por ingredientes, puedes escribir varios separados por comas, por ejemplo `pollo, arroz`. La búsqueda exige que aparezcan todos.
-- Filtro por categoría o por todas las recetas, orden alfabético y favoritos guardados en el dispositivo.
-- Vista móvil o de ordenador y ampliación recordada entre recetas.
-- Vista de las páginas originales, incluidas las continuaciones de recetas de varias páginas.
-- Aviso para actualizar la aplicación cuando hay una versión nueva.
-- Instalación en la pantalla de inicio mediante el manifiesto web.
-- Consulta sin conexión después de que el navegador haya guardado los recursos en caché.
+Al entrar aparece una breve bienvenida inspirada en la portada del libro. Se puede saltar y se omite si el dispositivo tiene activada la preferencia de movimiento reducido.
 
-> Las recetas se reproducen del documento familiar. Algunas pueden tener cantidades o pasos incompletos en el original. El filtro por ingredientes utiliza el texto extraído del PDF y puede heredar erratas del documento.
-
-## Publicar en GitHub Pages
-
-### Opción recomendada: repositorio `braugilabert/Recetario`
-
-La aplicación está preparada con **rutas relativas**, por lo que puede publicarse en:
-
-**[https://braugilabert.github.io/App-Recetario/](https://braugilabert.github.io/App-Recetario/)**
-
-1. Copia **todo el contenido** de esta carpeta (incluida la carpeta `paginas/`) a la **raíz de la rama** que publiques en GitHub Pages del repositorio `Recetario`.
-2. En el repositorio, abre **Settings → Pages**.
-3. En **Build and deployment**, elige **Deploy from a branch** y selecciona la rama que contiene estos archivos y la carpeta **`/ (root)`**. Guarda los cambios.
-4. Visita la URL anterior cuando se complete la publicación.
-
-**Importante:** si el repositorio `Recetario` ya contiene otros archivos o una web existente, haz una copia antes de reemplazar nada. También puedes colocar esta PWA en una subcarpeta y ajustar la URL correspondiente. No hace falta subir el PDF de 119 MB: las páginas optimizadas ya están en `paginas/`.
-
-### Si prefieres usar la raíz `https://braugilabert.github.io/`
-
-Publica estos archivos en el repositorio especial **`braugilabert.github.io`**, en la carpeta raíz configurada para Pages. Esto sustituiría su página de inicio actual si ya existe: evita hacerlo si quieres conservarla. Las rutas relativas funcionan en ambos casos.
+Los favoritos y las preferencias se guardan en el navegador o dispositivo donde se utilizan; no se sincronizan entre dispositivos. Borrar los datos del sitio puede eliminarlos.
 
 ## Instalar en el móvil
 
-- **Android:** abre la web en Chrome y utiliza la opción **Instalar aplicación** o **Añadir a pantalla de inicio** si aparece.
-- **iPhone/iPad:** abre la web en Safari y usa **Compartir → Añadir a pantalla de inicio**.
+Abre el [recetario](https://braugilabert.github.io/App-Recetario/) y pulsa **Instalar app**:
 
-La instalación depende del navegador y de sus condiciones de compatibilidad. Para funcionar como PWA es necesario servirla por HTTPS o localhost, no abrir `index.html` directamente como archivo.
+- **Android:** acepta la instalación si el navegador la ofrece. Si no aparece el diálogo, abre el menú del navegador y elige **Instalar aplicación** o **Añadir a pantalla de inicio**.
+- **iPhone o iPad:** pulsa **Compartir** y después **Añadir a pantalla de inicio**. Si no encuentras la opción, abre el recetario en Safari.
 
-## Estructura del proyecto
+Las opciones pueden variar según el navegador y la versión del sistema. Si la aplicación ya está instalada, el botón de instalación se oculta.
 
-```text
-index.html             Interfaz, navegación y buscadores
-recetas.json           Índice de recetas e ingredientes
-paginas/*.webp         Páginas originales optimizadas
-icon.png               Fotografía de portada como icono
-manifest.webmanifest   Datos de instalación PWA
-sw.js                  Caché para uso sin conexión
-.nojekyll              Evita procesamiento Jekyll en GitHub Pages
-README.md              Documentación
+Cuando haya una nueva versión disponible, la app puede mostrar un aviso con el botón **Actualizar**. La primera descarga y las actualizaciones necesitan conexión; una vez guardados los archivos, las páginas se pueden consultar sin conexión.
+
+## Para trabajar con el proyecto
+
+La aplicación es una web estática: utiliza HTML, CSS y JavaScript, sin compilación ni dependencias de ejecución. Para probarla en tu ordenador, abre una terminal en la carpeta del proyecto y ejecuta:
+
+```bash
+python3 -m http.server 8000
 ```
 
-## Actualizar recetas
+Después visita `http://localhost:8000/`. Es preferible usar un servidor local a abrir directamente `index.html`, ya que la aplicación carga `recetas.json` y utiliza un service worker.
 
-1. Edita `recetas.json` para cambiar títulos, categorías, páginas o ingredientes.
-2. Sustituye las imágenes de `paginas/` si modificas el recetario.
-3. Cambia el nombre de la caché en `sw.js` (por ejemplo, `recetas-familia-v5`) y publica los cambios para forzar la nueva descarga.
+### Archivos principales
 
-## Privacidad y contenido
+```text
+index.html              Interfaz, bienvenida, navegación y búsqueda
+recetas.json            Títulos, categorías, autorías, ingredientes y páginas
+paginas/                Imágenes de las páginas del recetario
+fotos/                  Fotografías de la bienvenida
+icon.png                Fotografía de portada e icono de la aplicación
+manifest.webmanifest    Datos para instalar la aplicación
+sw.js                   Service worker y lista de archivos para la caché
+previsualizaciones/     Capturas utilizadas en este README
+```
 
-El icono y las páginas pueden incluir **fotografías familiares**. GitHub Pages publica el contenido de la web para cualquier visitante; revisa las imágenes antes de hacer público el repositorio.
+`recetas.json` es el índice que utiliza el buscador; al abrir una receta, la aplicación muestra las imágenes indicadas por sus campos `page` y `end`. Los nombres de esos archivos son identificadores de la app y no tienen por qué coincidir con la numeración impresa en el PDF.
 
-El contenido y las imágenes del recetario pertenecen a sus respectivos titulares. No se concede una licencia de reutilización por el hecho de publicar este proyecto.
+### Actualizar recetas o archivos
+
+1. Edita `recetas.json` y, si corresponde, las imágenes de `paginas/`. Comprueba que cada receta abre las páginas correctas y que los ingredientes coinciden con lo que se ve en ellas.
+2. Si añades archivos necesarios para la consulta sin conexión, inclúyelos en la lista `FILES` de `sw.js`.
+3. Cambia el nombre de la caché en `sw.js` para que la aplicación descargue la nueva versión y publica los cambios en la rama configurada en GitHub Pages.
+
+Los títulos y números de página también forman parte de la identificación de los favoritos. Si se modifican, hay que contemplar la migración de los favoritos existentes.
+
+## Sobre el contenido
+
+El recetario reproduce material familiar; algunas recetas pueden tener cantidades o pasos incompletos en el original. Las fotografías familiares y las páginas incluidas en este repositorio son accesibles públicamente a través de GitHub Pages. Sus contenidos pertenecen a sus respectivos titulares.
