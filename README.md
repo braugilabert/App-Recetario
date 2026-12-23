@@ -2,6 +2,14 @@
 
 Recetario familiar en formato **PWA (Progressive Web App)**, adaptado a móvil, con las páginas originales del recetario y la fotografía de portada como icono.
 
+## Previsualización
+
+Así se ve la aplicación al consultar los entrantes:
+
+<img src="previsualizaciones/app-entrantes.png" alt="Vista de la aplicación con el buscador y la lista de entrantes" width="420">
+
+[Abre el recetario](https://braugilabert.github.io/App-Recetario/)
+
 ## Funciones
 
 - **117 recetas** distribuidas en **Entrantes**, **Platos principales** y **Postres**.
