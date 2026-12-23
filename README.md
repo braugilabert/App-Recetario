@@ -23,7 +23,7 @@
 - **Elegir la vista de móvil u ordenador** desde la propia aplicación. La elección también se guarda en el dispositivo.
 - **Instalar la aplicación** y consultar el contenido sin conexión después de que se haya descargado en la caché del navegador.
 
-Al entrar aparece una breve bienvenida inspirada en la portada del libro. Se puede saltar y se omite si el dispositivo tiene activada la preferencia de movimiento reducido.
+Al entrar aparece una breve bienvenida inspirada en la portada del libro. Desaparece automáticamente y se omite si el dispositivo tiene activada la preferencia de movimiento reducido.
 
 Los favoritos y las preferencias se guardan en el navegador o dispositivo donde se utilizan; no se sincronizan entre dispositivos. Borrar los datos del sitio puede eliminarlos.
 
