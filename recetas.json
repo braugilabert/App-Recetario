@@ -1,1 +1,938 @@
-[{"title":"Croquetas de huevo duro","page":9,"end":9,"cat":"entrantes","group":"Belén","ingredientes":"Huevos duros Aceite y harina Leche Ajos, opcional Huevo y harina o pan rallado para rebozar"},{"title":"Croquetas de bacalao","page":10,"end":10,"cat":"entrantes","group":"Belén","ingredientes":"Pan duro a remojo en agua Bacalao desalado 1 huevo crudo Un poco de perejil picado 1 cucharada sopera de harina Pimienta y nuez moscada Pan rallado para freírlas Croquetas de carne"},{"title":"Croquetas de carne","page":10,"end":10,"cat":"entrantes","group":"Belén","ingredientes":"Resto de carne de cocido Pan duro mojado en agua Pan rallado Harina, en su caso Ajo y perejil Huevo"},{"title":"Sopa de menudillos de mamá","page":11,"end":11,"cat":"entrantes","group":"Belén","ingredientes":"Menudillos de pollo 2 huevos cocidos Jamón serrano y 1 hueso Pan y agua Aceite de oliva virgen extra Cúrcuma o azafrán y sal"},{"title":"Libro de ternera","page":12,"end":12,"cat":"principales","group":"Belén","ingredientes":"1 libro de ternera abierto y sin nervios Pimienta y sal Zumo de limón 2 lonchas gruesas de jamón serrano Hilo para atarlo Aceite"},{"title":"Redondo de ternera","page":12,"end":12,"cat":"principales","group":"Belén","ingredientes":"1 redondo con 3 incisiones Beicon muy fino Cebollas 1 tomate Zanahorias"},{"title":"Arroz con pie y oreja","page":13,"end":13,"cat":"principales","group":"Belén","ingredientes":"Pie y oreja Arroz Aceite y dientes de ajo Garbanzos Limón y sal"},{"title":"Gachamiga","page":14,"end":14,"cat":"principales","group":"Belén","ingredientes":"3 ajos sin pelar 110 ml de aceite 200 g de harina 0,6 de agua Salchichas o beicon"},{"title":"Gazpachos manchegos","page":15,"end":15,"cat":"principales","group":"Belén","ingredientes":"½ cebolla morada pequeña, picada o rallada ½ conejo y ½ pollo de campo (5 trozos) 1 cabeza de ajos y 2 hojas de laurel Tomate frito [cantidad ilegible] Cúrcuma y azafrán 1 o 2 cucharadas de tomate concentrado [conﬁrmar] 1 torta y media 1 cucharada de tomillo AOVE"},{"title":"Arroz tonto","page":16,"end":16,"cat":"principales","group":"Belén","ingredientes":"Arroz Caldo de cocido: doble cantidad que de arroz Garbanzos y carne del cocido Tomate para sofreír Ajos y aceite Opcional: pimiento rojo o verde y ajos tiernos"},{"title":"Patatas con pimiento","page":17,"end":17,"cat":"principales","group":"Belén","ingredientes":"Patatas Pimientos verdes y, si se desea, rojos Aceite Sal al gusto"},{"title":"Patatas del yayo con huevos","page":18,"end":18,"cat":"principales","group":"Belén","ingredientes":"Patatas Huevos Aceite"},{"title":"Pisto de la yaya","page":19,"end":19,"cat":"principales","group":"Belén","ingredientes":"Tomate natural triturado o tomate frito Cebolla y pimiento Aceite 2 huevos"},{"title":"Potaje blanco de mamá","page":20,"end":20,"cat":"principales","group":"Belén","ingredientes":"Patatas Habichuelas, en remojo desde la noche anterior Bacalao, en agua 1 huevo entero 1 diente de ajo Aceite de oliva Agua"},{"title":"Lentejas de mamá","page":21,"end":21,"cat":"principales","group":"Belén","ingredientes":"Lentejas pardinas, en remojo · Cebolla rallada o muy picada; o entera si se hace en crudo · Tomate rallado, o entero si se hace en crudo · Laurel · Pimiento verde o rojo · Agua"},{"title":"Potaje de garbanzos de mamá","page":21,"end":21,"cat":"principales","group":"Belén","ingredientes":"1 bolsa de espinacas o acelgas · 1 bote de garbanzos cocidos · Dientes de ajo · Pan frito · Almendras · Pimentón dulce de la Vera · 1 cebolla y tomate · Aceite de oliva y agua"},{"title":"Arroz con bacalao y garbanzos","page":22,"end":22,"cat":"principales","group":"Belén","ingredientes":"Arroz Bacalao salado Garbanzos Tomate Pimiento Ajo Coliﬂor, opcional"},{"title":"Cocido de mamá","page":23,"end":23,"cat":"principales","group":"Belén","ingredientes":"Morcillo de ternera Gallina o pollo de campo Tocino ibérico Huesos de ternera y de jamón serrano Garbanzos, judías verdes, patatas y zanahorias Cúrcuma o azafrán y sal Para las pelotas: carne de ternera y magro de cerdo, pan rallado y miga, 2 huevos, perejil, piñones y ralladura de limón"},{"title":"Patatas con ternera, pavo o pollo","page":24,"end":24,"cat":"principales","group":"Belén","ingredientes":"Patatas Ternera, pavo o pollo en tacos Cebolla, tomate, pimiento y zanahoria Aceite de oliva virgen extra Pimienta, cúrcuma o azafrán y sal"},{"title":"Buñuelos de viento","page":25,"end":25,"cat":"postres","group":"Belén","ingredientes":"150 g de harina de trigo común 250 ml de agua 4 huevos grandes o M 50 g de mantequilla 5 g de sal 10 g de levadura química 50 g de azúcar para rebozar Piel de limón y aceite para freír"},{"title":"Galletas de mamá","page":26,"end":26,"cat":"postres","group":"Belén","ingredientes":"700 g de harina de trigo común 250 g de azúcar 15 g de levadura química 2 huevos 125 ml de leche 150 ml de aceite de girasol Agua y azúcar para acabar"},{"title":"Patatas gratinadas de tía Gracia","page":29,"end":29,"cat":"entrantes","group":"Almansa","ingredientes":"Patatas Cebolla frita Queso"},{"title":"Flan de huevo de tía Maruja","page":30,"end":30,"cat":"postres","group":"Almansa","ingredientes":"½ l de leche 4 huevos 4 cucharadas soperas de azúcar"},{"title":"Pudin de manzanas de tía Gracia","page":31,"end":31,"cat":"postres","group":"Almansa","ingredientes":"Pan del día anterior en rebanadas muy ﬁnas 2 manzanas 5 huevos ½ l de leche Azúcar tostada y un poco de agua"},{"title":"Buñuelos de la prima Paqui","page":32,"end":32,"cat":"postres","group":"Almansa","ingredientes":"250 g de leche 100 g de mantequilla 1 cucharadita de sal 1 pizca de azúcar 160 g de harina 4 huevos 1 cucharadita de polvo de hornear Aceite para freír"},{"title":"Sorbete de limón de Paqui","page":33,"end":33,"cat":"postres","group":"Almansa","ingredientes":"Hielo Piel de 1 limón 1 botella de cava [cantidad por conﬁrmar] 375 g de leche condensada, retirando 1 cucharada sopera 3 yogures naturales"},{"title":"Tortas de calabaza de tía Gracia","page":34,"end":34,"cat":"postres","group":"Almansa","ingredientes":"Calabaza asada Azúcar: ½ del peso de la calabaza Aceite: ¼ del peso de la calabaza Ralladura de limón Harina, la que admita"},{"title":"Bizcocho de tía Gracia","page":35,"end":35,"cat":"postres","group":"Almansa","ingredientes":"3 huevos 1 taza de azúcar 1 taza de harina 1 gaseosa"},{"title":"Magdalenas de tía Pepita","page":36,"end":36,"cat":"postres","group":"Almansa","ingredientes":"1 docena de huevos ½ de aceite ½ kg de harina 3 sobres de gaseosa Ralladura de limón ½ kg de azúcar"},{"title":"Rollos de vino de tía Gracia","page":37,"end":37,"cat":"postres","group":"Almansa","ingredientes":"1 vasito de vino blanco 2 vasitos de aceite de girasol 1 cucharada de azúcar Ralladura de limón"},{"title":"Empanada de tomate","page":40,"end":40,"cat":"entrantes","group":"Teresa","ingredientes":"Para una bandeja de horno; para menos, la mitad 2 vasos de leche 2 «casaos» de aceite de oliva, no colmados 1 vaso y medio de vino blanco Aproximadamente 1 kg de harina 2 cucharadas colmadas de pimentón dulce de la Vera 4 huevos duros y 1 cebolla grande 6 latas pequeñas de atún 1 bote y medio de tomate de medio kilo, o tomates naturales Clara de huevo para pintar"},{"title":"Pelotas Teresa","page":41,"end":41,"cat":"principales","group":"Teresa","ingredientes":"½ kg de ternera ½ kg de pollo o pavo 1 blanco 1 longanizita Tocino con veta de jamón Ralladura y zumo de 1 limón 2 huevos y 1 puñado de piñones Ajos laminados y perejil Miga de pan de hogaza mojada en agua Canela, pimienta y clavo"},{"title":"Cocido con pelotas","page":42,"end":42,"cat":"principales","group":"Teresa","ingredientes":"Para el cocido: apio, zanahoria y chirivía; patatas y boniato 300 g de garbanzos 500–600 g de carnes: pechuga de pollo o gallina, contramuslo y muslo de pollo, garreta o morcillo 1 hueso de espinazo o de tuétano, tocino y morcilla de cebolla Para las pelotas: unos 600 g para picar de ternera, cerdo, contramuslo de pollo, 4 higaditos, 2 longanizas rojas y 1 blanco Unos 500 g de miga de pan de 3 o 4 días Tocino, morcillas de cebolla, 3 huevos, sal, 3 ajos, perejil, limón y piñones"},{"title":"Potaje de calabaza","page":43,"end":43,"cat":"principales","group":"Teresa","ingredientes":"2 o 3 trozos de calabaza 1 cebolla, 1 tomate y 1 pimiento rojo Ajos, laurel y vino blanco Aceite de oliva Patatas y judías verdes de garbanzos y unas pocas lentejas Sal, pimienta, comino y azafrán"},{"title":"Caldo colorado con bacalao","page":44,"end":44,"cat":"principales","group":"Teresa","ingredientes":"200 g de bacalao en salazón 1 cebolla, 1 ñora y 1 tomate 2 alcachofas y 1 cabeza de ajos 1 kg de patatas 4 huevos Comino y poca sal"},{"title":"Cordero al horno","page":44,"end":44,"cat":"principales","group":"Teresa","ingredientes":"1 kg de pierna de cordero Patatas, cebolla y ajos Alcachofas Sal, pimienta y vino blanco 2 vasitos de agua"},{"title":"Migas de pan","page":45,"end":45,"cat":"principales","group":"Teresa","ingredientes":"1 pan de kilo de varios días 2 longanizas rojas 2 tiras de panceta 6 ajos secos y 1 ñora 2 patatas Aceite: ½ [unidad sin indicar] Uvas para acompañar, opcional"},{"title":"Arroz con conejo y caracoles","page":46,"end":46,"cat":"principales","group":"Teresa","ingredientes":"1 kg de conejo 200 ml de aceite 1 pimiento rojo y 1 cabeza de ajos 400 g de arroz y 800 ml de agua 100 g de garbanzos 1 tomate, sal y azafrán Caracoles"},{"title":"Arroz de vigilia","page":47,"end":47,"cat":"principales","group":"Teresa","ingredientes":"150 g de legumbres: alubias, lentejas y garbanzos Nabo, chirivía y zanahoria Acelga y alcachofas Patata y boniato Sal y 1 cucharadita de pimentón Aceite de oliva Arroz y agua"},{"title":"Arroz al horno","page":48,"end":48,"cat":"principales","group":"Teresa","ingredientes":"Sobras de cocido, si se tienen Morcilla, panceta y costillitas de cerdo Garbanzos, patata, tomate y ajos Aceite de oliva y sal 1 cucharadita de pimentón dulce 400 g de arroz y 800 ml de caldo Si no hay sobras: caldo de pollo con verduras"},{"title":"Michirones","page":49,"end":49,"cat":"principales","group":"Teresa","ingredientes":"500 g de habas secas 100 g de jamón serrano en tacos 1 hueso de jamón serrano 100 g de chorizo Un poco de panceta o tocino Laurel y 1 cucharadita de pimentón dulce 2 guindillas Sal al gusto"},{"title":"Estofado de pulpo","page":50,"end":50,"cat":"principales","group":"Teresa","ingredientes":"1 pulpo de algo más de 1 kg 1 cebolla grande y 1 kg de patatas Pimienta negra [cantidad por confirmar] 6 dientes de ajo 1 vaso de vino blanco Aceite de oliva virgen Perejil y pimentón dulce 2 hojas de laurel Almendras picadas y sal al gusto"},{"title":"Sopada","page":51,"end":51,"cat":"postres","group":"Teresa","ingredientes":"1 litro de leche 2 sobres de Flan del Niño Canela en rama y en polvo 1 corteza de limón 1 paquete de galletas Río 4 cucharadas de azúcar"},{"title":"Plato ligero","page":52,"end":52,"cat":"postres","group":"Teresa","ingredientes":"Mona de Pascua o magdalenas bizcochadas 5 huevos 100 g de azúcar Leche y crema de licor Anís y canela"},{"title":"Suflé","page":53,"end":53,"cat":"postres","group":"Teresa","ingredientes":"1 litro de leche 2 sobres de Flan del Chino 3 huevos Un chorrito de brandy 6 cucharadas de azúcar 10 cucharadas de azúcar para caramelizar Magdalenas"},{"title":"Pan de higo","page":53,"end":53,"cat":"postres","group":"Teresa","ingredientes":"Higos secos Almendras Canela Matalahúva Harina de maíz"},{"title":"Pastel de Teresa Zaplana","page":54,"end":54,"cat":"postres","group":"Teresa","ingredientes":"3 magdalenas en rodajas 1 litro de leche entera 1 paquete de preparado para ﬂan con azúcar 1 chorro de coñac 2 yemas y 2 claras de huevo"},{"title":"Tarta de galletas y chocolate","page":55,"end":55,"cat":"postres","group":"Teresa","ingredientes":"8 paquetes de galletas Río o tipo María 1 bote pequeño de leche condensada 2 tarrinas de Tulipán 4 yemas de huevo 12 cucharadas de azúcar 1 litro de leche 1 paquete de chocolate Valor de ½ kg Coco rallado, opcional; adornos al gusto"},{"title":"Filetes de ternera en salsa","page":58,"end":58,"cat":"principales","group":"Carmen","ingredientes":"1 kg de ﬁletes de ternera 100 g de harina de trigo 1 cebolla 2 zanahorias 2 dientes de ajo 1 pellizco de azafrán en hebras 200 ml de vino blanco 1 hoja de laurel Aceite de oliva virgen extra Sal y pimienta Agua"},{"title":"Cocido con pelotas","page":59,"end":59,"cat":"principales","group":"Carmen","ingredientes":"Para el cocido: 500 g de pechuga de pollo; 100 g de panceta salada ibérica; 150 g de hueso de jamón; 230 g de codillo de cerdo; 1 nabo; 1 chirivía; 3 ramas de apio; 3 zanahorias; 1 patata por persona; 500 g de garbanzos cocidos; 3 hebras de azafrán. Para las pelotas: 200 g de pan duro remojado y escurrido; piñones; ¼ cucharadita de canela; ¼ cucharadita de nuez moscada; 1 cucharadita de sal en escamas; pimienta; 2 huevos L; ralladura de 1 limón; 2 dientes de ajo; perejil; 750 g de carne de ternera y cerdo; 250 g de pechuga de pavo o pollo; 1 blanco."},{"title":"Patatas chafadas de Juse","page":62,"end":62,"cat":"entrantes","group":"Familia Verdú","ingredientes":"1 kg aproximadamente de patatas Aceite de oliva Tomillo Romero Pimentón dulce suave Sal y sal gorda o en escamas"},{"title":"Lasaña «a mi manera»","page":63,"end":64,"cat":"principales","group":"Familia Verdú","ingredientes":"Placas de lasaña. Las que no necesitan precocción ahorran tiempo. Si son de hervir, sigue las instrucciones del paquete. Queso para gratinar. Para la boloñesa Para la bechamel Ternera y pollo picados, más o menos a partes iguales. El pollo hace la mezcla más suave. Verduras para un buen sofrito, lo que pida la nevera y el momento. 1 bote de tomate triturado y 1 o 2 cucharaditas de tomate concentrado. 1 pizca de bicarbonato para la acidez. ½ vaso de vino tinto. Mantequilla. Un chorrito de nata o leche. Mozzarella fresca o burrata. Sal y pimienta negra. 2 cucharadas de mantequilla. Un chorretón de aceite. 2–3 cucharadas de harina de trigo. ½ litro de leche, o algo más. Añádela poco a poco mientras remueves. Para esta lasaña queda mejor una bechamel ligera. Sal, pimienta y una pizca de nuez moscada. 63"},{"title":"«Pollete» kebab","page":65,"end":66,"cat":"principales","group":"Familia Verdú","ingredientes":"Para el «pollete» kebab Pechuga de pollo troceada. Comino y cilantro. El cilantro divide a la humanidad, pero le da el rollo que busca la receta. Pimentón dulce, orégano, pimienta negra y sal. Ajo en polvo y cebolla en polvo. Un chorrito de aceite de oliva para que resbale todo bien. Para el montaje Tortilla o wrap, tostado previamente. Verduritas al gusto: hojas verdes, tomate y cebolla. Un extra de salsa al final si te apetece. Para la salsa blanca «fit» Kéfir o yogur («yogurcito falso»). Bastante ajo. Cilantro picado y un chorrete de limón. Sal, pimienta, un poco de aceite de oliva y un poquito de comino. Si le falta dulzor, un chorrito de agave, miel o sirope (opcional). 65"},{"title":"Tomate con pimientos y bacalao de Encarna","page":69,"end":69,"cat":"entrantes","group":"Más recetas","ingredientes":"Tomate de bote tipo pera 50 g de azúcar por cada 1 kg de tomate Pimientos rojos asados Bacalao"},{"title":"Ensalada de alcachofas de Encarna","page":69,"end":69,"cat":"entrantes","group":"Más recetas","ingredientes":"Alcachofas de bote, cortadas y bien escurridas Huevo duro Atún Mayonesa Pimienta Albahaca"},{"title":"Arroz con costra","page":70,"end":70,"cat":"principales","group":"Más recetas","ingredientes":"Arroz y tomate 1 huevo por persona Pechuga de pollo en trozos Caldo de pollo con carcasa y hueso de jamón serrano 1 blanco, 1 longaniza blanca y 1 roja 1 morcilla de cebolla Garbanzos y colorante"},{"title":"Espaldilla de ternera","page":71,"end":71,"cat":"principales","group":"Más recetas","ingredientes":"800 g de espaldilla de ternera 150 g de tocineta de cerdo 2 cebollas picadas y 3 puerros troceados 1 pizca de harina y otra de pimentón de la Vera ½ l de vino tinto joven Tomate frito y 1 puñado de guisantes Aceite de oliva, sal y pimienta"},{"title":"Pularda rellena","page":72,"end":72,"cat":"principales","group":"Más recetas","ingredientes":"1 pularda o pollo relleno 2 puerros y 3 zanahorias medianas 2 ajos secos y 1 cebolla grande 1 tomate mediano y perejil 2 o 3 cucharadas de aceite de oliva virgen extra ½ vaso pequeño de coñac y ½ de vino blanco 1½ pastillas de caldo de pollo Sal y pimienta Hierbas provenzales y albahaca, opcionales"},{"title":"Bizcocho de higos","page":73,"end":73,"cat":"postres","group":"Más recetas","ingredientes":"95 g de harina y canela en polvo 120 g de higos frescos 200 g de almendra molida 195 g de mantequilla en pomada 3 yemas, 2 claras y 1 huevo entero 30 g de leche 45 g de azúcar"},{"title":"Tarta de queso de La Viña de Pilar","page":74,"end":74,"cat":"postres","group":"Más recetas","ingredientes":"1 kg de queso crema 200 cl de nata Harina: 1½ cucharadas o 30 g 7 huevos 400 g de azúcar Molde de 24–26 cm"},{"title":"Pimientos asados con boquerones","page":77,"end":77,"cat":"entrantes","group":"Maribel","ingredientes":"1 pimiento rojo 1 pimiento verde Boquerones Aceite de oliva virgen extra Ajo Perejil"},{"title":"Gazpacho verde","page":78,"end":78,"cat":"entrantes","group":"Maribel","ingredientes":"2 calabacines grandes · 100 g de rúcula · 100 g de nueces · 1 manojo de albahaca · 1 cebolla tierna pequeña · 25 ml de vinagre de Jerez · 100 ml de aceite de oliva virgen extra · Agua fría y sal"},{"title":"Gazpacho de cerezas","page":78,"end":78,"cat":"entrantes","group":"Maribel","ingredientes":"½ kg de cerezas · 1 tomate rojo · 1 pimiento italiano · 1 trozo de pimiento morrón · ½ cebolla tierna · 1 diente de ajo · 1 rebanada de pan · Vinagre de vino tinto · Aceite de oliva y sal gorda · Agua, si se desea"},{"title":"Gazpacho de sandía","page":79,"end":79,"cat":"entrantes","group":"Maribel","ingredientes":"500 g de sandía · 2 tomates maduros · ½ diente de ajo · ½ cebolla tierna pequeña · ½ pepino pelado y ¼ de pimiento rojo · 4 hojas de albahaca · 2 cucharadas de aceite de oliva · 3 cucharaditas de vinagre de manzana · ½ vaso de agua fría, sal y pimienta"},{"title":"Ajoblanco con melón","page":79,"end":79,"cat":"entrantes","group":"Maribel","ingredientes":"150 g de almendras · 100 g de miga de pan · 300 g de melón · Aceite de oliva · Vinagre de Jerez · 1 ajo"},{"title":"Pimientos de piquillo rellenos","page":80,"end":80,"cat":"entrantes","group":"Maribel","ingredientes":"Pimientos de piquillo asados · Calamares, sepia o bacalao · Bechamel como para croquetas · Ajos en láminas · Un poco de azúcar · Salsa, si se desea"},{"title":"Pan integral de espelta","page":80,"end":80,"cat":"entrantes","group":"Maribel","ingredientes":"500 g de harina integral de espelta · 7 g de levadura de panadería en polvo · 1 cucharadita de sal · 400 g de agua templada"},{"title":"Causa limeña","page":81,"end":81,"cat":"entrantes","group":"Maribel","ingredientes":"2 patatas medianas 2 cucharadas de ají amarillo Zumo de ½ lima 1 lata de atún 1 huevo cocido 2 cucharadas de cebolla picada 2 cucharadas de mayonesa o al gusto 1 aguacate Sal y cilantro picado"},{"title":"Crema de coliflor","page":82,"end":82,"cat":"entrantes","group":"Maribel","ingredientes":"1 coliﬂor 2 puerros 3 dientes de ajo Sal y pimienta Aceite de oliva virgen extra"},{"title":"Ensalada «El Mercat»","page":83,"end":83,"cat":"entrantes","group":"Maribel","ingredientes":"Lechugas variadas · Foie en dados o láminas · Queso de Burgos en dados · Mango en dados · Aceite de oliva · Vinagre de Módena o zumo de naranja · Miel"},{"title":"Ensalada de brevas","page":83,"end":83,"cat":"entrantes","group":"Maribel","ingredientes":"Lechuga · Brevas · Langostinos · Setas o champiñones · Aceite de oliva · Sal · Vinagre de Módena"},{"title":"Pastel de boquerón","page":84,"end":84,"cat":"entrantes","group":"Maribel","ingredientes":"Masa de hojaldre refrigerada · Boquerón fresco · Cebolla pochada con pimiento · Nuez moscada · Tomate frito"},{"title":"Coca de mollitas","page":84,"end":84,"cat":"entrantes","group":"Maribel","ingredientes":"Para la base: 300 g de harina, 150 ml de aceite, 100 ml de vino blanco, 1 cucharada de levadura química y 1 cucharada de sal; o una base de hojaldre. · Para las mollitas: 160 g de harina, 60 ml de aceite de oliva virgen extra y una pizca de sal."},{"title":"Masa de coca de María","page":85,"end":85,"cat":"entrantes","group":"Maribel","ingredientes":"1 vaso de agua templada 1 vaso de aceite de girasol Sal Levadura prensada Harina de trigo, aproximadamente ½ kg Para cubrir: verduras o tomate con salchichas, sardinas o atún; mozzarella opcional"},{"title":"Pastel de salmón y espinacas","page":86,"end":86,"cat":"entrantes","group":"Maribel","ingredientes":"4 huevos y 1 huevo cocido 250–300 g de hojas de espinacas Salmón Queso de untar Cebolla conﬁtada Mantequilla"},{"title":"Masa de empanada de Aurora","page":87,"end":87,"cat":"entrantes","group":"Maribel","ingredientes":"¾ de vaso de agua de aceite de oliva La misma medida de leche Harina, aproximadamente ¼ kg Relleno al gusto"},{"title":"Ensalada de alubias","page":88,"end":88,"cat":"entrantes","group":"Maribel","ingredientes":"Alubias blancas · Aguacate · Tomate · Sardinas de lata o caballa · Cebolla tierna · Para la vinagreta: sal, pimienta, aceite de oliva y vinagre"},{"title":"Foie envuelto en cecina","page":88,"end":88,"cat":"entrantes","group":"Maribel","ingredientes":"Foie · Cecina · Aceite de oliva · Queso parmesano"},{"title":"Ceviche de langostinos","page":89,"end":89,"cat":"entrantes","group":"Maribel","ingredientes":"Langostinos cocidos Cilantro Zumo de limón y naranja Cebolla morada Ajo machacado Aceite de oliva y sal"},{"title":"Solomillos en escabeche","page":90,"end":90,"cat":"entrantes","group":"Maribel","ingredientes":"2 solomillos 1 vaso de agua de aceite de oliva 0,4° 1 vaso de vino de vinagre de manzana o Jerez 4 dientes de ajo 4 hojas pequeñas de laurel 15 granos de pimienta Romero o tomillo"},{"title":"Atún en escabeche","page":91,"end":91,"cat":"entrantes","group":"Maribel","ingredientes":"Filetes gruesos de atún cortados en dados Cebolla: ½ del peso del atún Laurel y pimienta negra en grano Aceite de oliva Vinagre de manzana Vino blanco y un poco de agua"},{"title":"Lomo de orza","page":92,"end":92,"cat":"entrantes","group":"Maribel","ingredientes":"1 kg de cinta de lomo en medallones gruesos 1 litro de aceite de oliva 4 dientes de ajo 1 cucharada de comino y 1 de orégano 4 clavos, pimentón dulce y 4 hojas de laurel Un chorro de vinagre y ½ vaso de vino blanco Sal y pimienta"},{"title":"Mero con alioli","page":93,"end":93,"cat":"principales","group":"Maribel","ingredientes":"Mero o pescado similar Aceite Ajo Nueces Miel"},{"title":"Atún sashimi","page":94,"end":94,"cat":"principales","group":"Maribel","ingredientes":"Atún · Salsa de soja · Aceite de oliva virgen extra · Sésamo"},{"title":"Pollo de campo al horno","page":94,"end":94,"cat":"principales","group":"Maribel","ingredientes":"1 pollo de campo entero · 100 g de sal por cada litro de agua · Tomillo · Romero"},{"title":"Marmitako","page":95,"end":95,"cat":"principales","group":"Maribel","ingredientes":"½ de atún o bonito 4 pimientos verdes 1 pimiento rojo 6 patatas 4 dientes de ajo 2 cebollas 1 puerro 3 rebanadas Tomate Vino blanco Brandy Aceite y sal"},{"title":"Musaka de verduras asadas","page":96,"end":96,"cat":"principales","group":"Maribel","ingredientes":"1 berenjena mediana 1 calabacín 1 cebolla 1 pimiento rojo 1 ajo Aceite de oliva virgen Pimienta 1 huevo batido 150 g de yogur griego 2 tomates a trozos 30 g de queso feta"},{"title":"Musaka de carne","page":97,"end":97,"cat":"principales","group":"Maribel","ingredientes":"1 kg de ternera y magro, y 2 blanquitos, todo picado 5 berenjenas en lonchas Bechamel con 1 litro de leche 4 cebollas 1 bote de tomate frito o pisto natural Ajo, perejil y 1 pimiento rojo Pimienta y un poco de comino"},{"title":"Rodaballo estofado","page":98,"end":98,"cat":"principales","group":"Maribel","ingredientes":"Rodaballo en trozos Cebolla Zanahoria 1 cucharada de harina Cerveza Caldo de pescado o marisco Sal"},{"title":"Solomillos con azúcar","page":99,"end":99,"cat":"principales","group":"Maribel","ingredientes":"Solomillos Azúcar 1 sobre de sopa de cebolla 1 lata de refresco de limón"},{"title":"Solomillo relleno en hojaldre","page":100,"end":100,"cat":"principales","group":"Maribel","ingredientes":"Solomillo de cerdo Sobrasada y dátiles Hojaldre y huevo 1 cebolla y vino tinto Redaño o aceite de oliva Sal y pimienta"},{"title":"Solomillo con naranja y miel","page":101,"end":101,"cat":"principales","group":"Maribel","ingredientes":"Solomillo Zumo de naranja Pimienta y sal 1 cucharada de aceite de oliva Mostaza y miel Espinacas, piñones y pasas"},{"title":"Bacalao a la vizcaína","page":102,"end":102,"cat":"principales","group":"Maribel","ingredientes":"Filetes de lomo de bacalao Aceite de oliva virgen extra Dientes de ajo en láminas Cocochas Opcional: gambas, almejas"},{"title":"Pollo al curry","page":103,"end":103,"cat":"principales","group":"Maribel","ingredientes":"4 contramuslos de pollo deshuesados o 2 pechugas 2 manzanas reineta o Golden 2 cucharadas de curry 1 vaso de vino de Jerez 1 cucharada de harina 1 pastilla de caldo 125 ml de nata 125 ml de leche 1 cebolla pequeña Aceite"},{"title":"Manitas de cerdo","page":104,"end":104,"cat":"principales","group":"Maribel","ingredientes":"Manitas de cerdo Sal y pimentón dulce Tomate frito y cebolla picada Almendras fritas 3 dientes de ajo 2 rebanadas de pan frito Aceite de oliva y piñones"},{"title":"Arroz con bogavante","page":105,"end":105,"cat":"principales","group":"Maribel","ingredientes":"½ kg de almejas o chirlas ½ kg de gambas o gambones 1 bogavante 1 cucharadita o cubito de salmorreta Arroz y agua para el caldo"},{"title":"Pavo de Navidad","page":106,"end":106,"cat":"principales","group":"Maribel","ingredientes":"1 pavo de unos 4 kg 1 vaso de leche y 1 de caldo de pollo Higos secos macerados 12 horas en vino blanco Cebolla, ajo, foie gras y panceta 2 cucharadas de pan rallado Vino blanco, sal y pimienta Manteca o mantequilla con especias 20 cebollitas francesas Compota de manzana para acompañar"},{"title":"Pastel de rape y merluza","page":107,"end":107,"cat":"principales","group":"Maribel","ingredientes":"2 colas de rape sin hueso ni espinas 1 merluza sin espinas Gambas Pan mojado en leche 4 huevos batidos Tomate frito Mantequilla y aceite de oliva Sal, pimienta y nuez moscada"},{"title":"Puntillitas con pasas","page":108,"end":108,"cat":"principales","group":"Maribel","ingredientes":"Puntillitas · Ajos tiernos · Cebolla rallada · Vino blanco · Pasas · Aceite de oliva virgen extra"},{"title":"Migas de pan","page":108,"end":108,"cat":"principales","group":"Maribel","ingredientes":"500 g de pan blanco duro · 250 ml de agua y una pizca de sal · 150–200 ml de aceite de oliva · 6–8 dientes de ajo · 150–200 g de panceta fresca en dados · 2–3 chorizos · 1 cucharadita de pimentón dulce · Uvas o huevos fritos para acompañar"},{"title":"Sepia con canela","page":109,"end":109,"cat":"principales","group":"Maribel","ingredientes":"Sepia en trozos Canela en rama Vino blanco Cebolla rallada Azafrán"},{"title":"Bizcocho tradicional","page":110,"end":110,"cat":"postres","group":"Maribel","ingredientes":"4 huevos · 200 g de harina o 3 envases de yogur de harina · 200 g de azúcar o 2 envases de azúcar · 100 g de aceite o 1 envase de aceite · 1 yogur · 1 sobre de levadura química · Ralladura de limón · Sal"},{"title":"Bizcocho de yogur","page":110,"end":110,"cat":"postres","group":"Maribel","ingredientes":"4 huevos · 3 medidas de yogur de harina · 1 yogur de limón · 2 medidas de yogur de azúcar · 1 sobre de levadura química · 1 medida de aceite de girasol o de oliva · Ralladura de limón · Opcional: agua, azúcar y naranja para el almíbar"},{"title":"Bizcocho de zanahoria","page":111,"end":111,"cat":"postres","group":"Maribel","ingredientes":"4 huevos 200 g de azúcar 250 g de zanahorias peladas 7 g de levadura 125 ml de aceite de oliva o girasol 200 g de harina"},{"title":"Bizcocho con fresas","page":112,"end":112,"cat":"postres","group":"Maribel","ingredientes":"250 g de harina 125 g de fresas 250 g de azúcar 90 g de mantequilla 3 huevos 1 yogur de fresa 1 sobre de levadura 1 pizca de sal Para decorar: azúcar glas y fresas"},{"title":"Flan de café","page":113,"end":113,"cat":"postres","group":"Maribel","ingredientes":"1 litro de nata para montar 1 sobre de preparado para flan de 8 raciones 3 cucharadas de café soluble o 1 vaso de 200 ml de café 2 cucharadas de azúcar"},{"title":"Helado de turrón","page":113,"end":113,"cat":"postres","group":"Maribel","ingredientes":"680 g de leche entera 1 cucharada de maicena 136 g de azúcar 180 g de turrón de Jijona"},{"title":"Helado de limón de Flory","page":114,"end":114,"cat":"postres","group":"Maribel","ingredientes":"4 limones · 1 bote de leche condensada · 2 botes de leche semidesnatada"},{"title":"Cordiales de Fina","page":114,"end":114,"cat":"postres","group":"Maribel","ingredientes":"375 g de almendra molida ﬁna · ¼ kg de azúcar · 1 vaso de agua · 2 huevos medianos · 1 cucharada de mistela · Cabello de ángel · Obleas"},{"title":"Arroz con leche","page":115,"end":115,"cat":"postres","group":"Maribel","ingredientes":"1,5 litros de leche 130 g de arroz 115 g de azúcar Vainilla Canela en rama Cáscara de naranja y de limón"},{"title":"Mousse de melocotón","page":116,"end":116,"cat":"postres","group":"Maribel","ingredientes":"700 g de melocotones 150 g de azúcar glas 1 limón pelado y sin pepitas ½ bote de leche evaporada 1 clara de huevo"},{"title":"Tarta de la abuela","page":117,"end":117,"cat":"postres","group":"Maribel","ingredientes":"400 g de galletas rectangulares o cuadradas · 330 g de chocolate de repostería · 100 g de mantequilla en pomada · 20 g de azúcar · 2 huevos · 120 g de agua · 300 ml de leche · 1 cucharadita de esencia de vainilla"},{"title":"Tarta cremosa de turrón","page":117,"end":117,"cat":"postres","group":"Maribel","ingredientes":"1 tableta de turrón · 2 tarrinas de queso de untar · 4 huevos · 5 cucharadas de azúcar blanco · 1 cucharada de harina de maíz · 200 ml de nata para montar"},{"title":"Tiramisú","page":118,"end":118,"cat":"postres","group":"Maribel","ingredientes":"2 tarrinas de mascarpone de 250 g 4 huevos o nata para montar Azúcar: la nota indica 40 g por huevo Galletas o bizcochos Café Chocolate puro rallado"},{"title":"Tiramisú de panettone","page":119,"end":119,"cat":"postres","group":"Maribel","ingredientes":"200 g de panettone de chocolate 75 g de azúcar 3 tazas de café 250 g de mascarpone 2 huevos Cacao puro en polvo"},{"title":"Monas o toñas","page":120,"end":120,"cat":"postres","group":"Maribel","ingredientes":"130 g de azúcar y piel de 1 limón 3 huevos 75 g de aceite de oliva suave 80 g de leche 40 g de levadura fresca 500 g de harina de fuerza Para el almíbar: 150 g de agua y 150 g de azúcar"},{"title":"Torta de manzana","page":121,"end":121,"cat":"postres","group":"Maribel","ingredientes":"1 copa de coñac 1 huevo 4 manzanas peladas ½ sobre de levadura química ¾ de tarrina de margarina 10 cucharadas de azúcar 8 cucharadas de harina 3 o 4 manzanas en láminas para adornar"}]
+[
+  {
+    "title": "Croquetas de huevo duro",
+    "page": 9,
+    "end": 9,
+    "cat": "entrantes",
+    "group": "Belén",
+    "ingredientes": "Huevos duros Aceite y harina Leche Ajos, opcional Huevo y harina o pan rallado para rebozar"
+  },
+  {
+    "title": "Croquetas de bacalao",
+    "page": 10,
+    "end": 10,
+    "cat": "entrantes",
+    "group": "Belén",
+    "ingredientes": "Pan duro a remojo en agua Bacalao desalado 1 huevo crudo Un poco de perejil picado 1 cucharada sopera de harina Pimienta y nuez moscada Pan rallado para freírlas"
+  },
+  {
+    "title": "Croquetas de carne",
+    "page": 10,
+    "end": 10,
+    "cat": "entrantes",
+    "group": "Belén",
+    "ingredientes": "Resto de carne de cocido Pan duro mojado en agua Pan rallado Harina, en su caso Ajo y perejil Huevo"
+  },
+  {
+    "title": "Sopa de menudillos de mamá",
+    "page": 11,
+    "end": 11,
+    "cat": "entrantes",
+    "group": "Belén",
+    "ingredientes": "Menudillos de pollo 2 huevos cocidos Jamón serrano y 1 hueso Pan y agua Aceite de oliva virgen extra Cúrcuma o azafrán y sal"
+  },
+  {
+    "title": "Libro de ternera",
+    "page": 12,
+    "end": 12,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "1 libro de ternera abierto y sin nervios Pimienta y sal Zumo de limón 2 lonchas gruesas de jamón serrano Hilo para atarlo Aceite"
+  },
+  {
+    "title": "Redondo de ternera",
+    "page": 12,
+    "end": 12,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "1 redondo con 3 incisiones Beicon muy fino Cebollas 1 tomate Zanahorias"
+  },
+  {
+    "title": "Arroz con pie y oreja",
+    "page": 13,
+    "end": 13,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Pie y oreja Arroz Aceite y dientes de ajo Garbanzos Limón y sal"
+  },
+  {
+    "title": "Gachamiga",
+    "page": 14,
+    "end": 14,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "3 ajos sin pelar 110 ml de aceite 200 g de harina 0,6 de agua Salchichas o beicon"
+  },
+  {
+    "title": "Gazpachos manchegos",
+    "page": 15,
+    "end": 15,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "½ cebolla morada pequeña, picada o rallada ½ conejo y ½ pollo de campo (5 trozos) 1 cabeza de ajos y 2 hojas de laurel Tomate frito Cúrcuma y azafrán 1 o 2 cucharadas de tomate concentrado 1 torta y media 1 cucharada de tomillo AOVE"
+  },
+  {
+    "title": "Arroz tonto",
+    "page": 16,
+    "end": 16,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Arroz Caldo de cocido: doble cantidad que de arroz Garbanzos y carne del cocido Tomate para sofreír Ajos y aceite Opcional: pimiento rojo o verde y ajos tiernos"
+  },
+  {
+    "title": "Patatas con pimiento",
+    "page": 17,
+    "end": 17,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Patatas Pimientos verdes y, si se desea, rojos Aceite Sal al gusto"
+  },
+  {
+    "title": "Patatas del yayo con huevos",
+    "page": 18,
+    "end": 18,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Patatas Huevos Aceite"
+  },
+  {
+    "title": "Pisto de la yaya",
+    "page": 19,
+    "end": 19,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Tomate natural triturado o tomate frito Cebolla y pimiento Aceite 2 huevos"
+  },
+  {
+    "title": "Potaje blanco de mamá",
+    "page": 20,
+    "end": 20,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Patatas Habichuelas, en remojo desde la noche anterior Bacalao, en agua 1 huevo entero 1 diente de ajo Aceite de oliva Agua"
+  },
+  {
+    "title": "Lentejas de mamá",
+    "page": 21,
+    "end": 21,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Lentejas pardinas, en remojo · Cebolla rallada o muy picada; o entera si se hace en crudo · Tomate rallado, o entero si se hace en crudo · Laurel · Pimiento verde o rojo · Agua"
+  },
+  {
+    "title": "Potaje de garbanzos de mamá",
+    "page": 21,
+    "end": 21,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "1 bolsa de espinacas o acelgas · 1 bote de garbanzos cocidos · Dientes de ajo · Pan frito · Almendras · Pimentón dulce de la Vera · 1 cebolla y tomate · Aceite de oliva y agua"
+  },
+  {
+    "title": "Arroz con bacalao y garbanzos",
+    "page": 22,
+    "end": 22,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Arroz Bacalao salado Garbanzos Tomate Pimiento Ajo Coliflor, opcional"
+  },
+  {
+    "title": "Cocido de mamá",
+    "page": 23,
+    "end": 23,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Morcillo de ternera Gallina o pollo de campo Tocino ibérico Huesos de ternera y de jamón serrano Garbanzos, judías verdes, patatas y zanahorias Cúrcuma o azafrán y sal Para las pelotas: carne de ternera y magro de cerdo, pan rallado y miga, 2 huevos, perejil, piñones y ralladura de limón"
+  },
+  {
+    "title": "Patatas con ternera, pavo o pollo",
+    "page": 24,
+    "end": 24,
+    "cat": "principales",
+    "group": "Belén",
+    "ingredientes": "Patatas Ternera, pavo o pollo en tacos Cebolla, tomate, pimiento y zanahoria Aceite de oliva virgen extra Pimienta, cúrcuma o azafrán y sal"
+  },
+  {
+    "title": "Buñuelos de viento",
+    "page": 25,
+    "end": 25,
+    "cat": "postres",
+    "group": "Belén",
+    "ingredientes": "150 g de harina de trigo común 250 ml de agua 4 huevos grandes o M 50 g de mantequilla 5 g de sal 10 g de levadura química 50 g de azúcar para rebozar Piel de limón y aceite para freír"
+  },
+  {
+    "title": "Galletas de mamá",
+    "page": 26,
+    "end": 26,
+    "cat": "postres",
+    "group": "Belén",
+    "ingredientes": "700 g de harina de trigo común 250 g de azúcar 15 g de levadura química 2 huevos 125 ml de leche 150 ml de aceite de girasol Agua y azúcar para acabar"
+  },
+  {
+    "title": "Patatas gratinadas de tía Gracia",
+    "page": 29,
+    "end": 29,
+    "cat": "entrantes",
+    "group": "Almansa",
+    "ingredientes": "Patatas Cebolla frita Queso"
+  },
+  {
+    "title": "Flan de huevo de tía Maruja",
+    "page": 30,
+    "end": 30,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "½ l de leche 4 huevos 4 cucharadas soperas de azúcar"
+  },
+  {
+    "title": "Pudin de manzanas de tía Gracia",
+    "page": 31,
+    "end": 31,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "Pan del día anterior en rebanadas muy finas 2 manzanas 5 huevos ½ l de leche Azúcar tostada y un poco de agua"
+  },
+  {
+    "title": "Buñuelos de la prima Paqui",
+    "page": 32,
+    "end": 32,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "250 g de leche 100 g de mantequilla 1 cucharadita de sal 1 pizca de azúcar 160 g de harina 4 huevos 1 cucharadita de polvo de hornear Aceite para freír"
+  },
+  {
+    "title": "Sorbete de limón de Paqui",
+    "page": 33,
+    "end": 33,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "Hielo Piel de 1 limón 1 botella de cava 375 g de leche condensada, retirando 1 cucharada sopera 3 yogures naturales"
+  },
+  {
+    "title": "Tortas de calabaza de tía Gracia",
+    "page": 34,
+    "end": 34,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "Calabaza asada Azúcar: ½ del peso de la calabaza Aceite: ¼ del peso de la calabaza Ralladura de limón Harina, la que admita"
+  },
+  {
+    "title": "Bizcocho de tía Gracia",
+    "page": 35,
+    "end": 35,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "3 huevos 1 taza de azúcar 1 taza de harina 1 gaseosa"
+  },
+  {
+    "title": "Magdalenas de tía Pepita",
+    "page": 36,
+    "end": 36,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "1 docena de huevos ½ de aceite ½ kg de harina 3 sobres de gaseosa Ralladura de limón ½ kg de azúcar"
+  },
+  {
+    "title": "Rollos de vino de tía Gracia",
+    "page": 37,
+    "end": 37,
+    "cat": "postres",
+    "group": "Almansa",
+    "ingredientes": "1 vasito de vino blanco 2 vasitos de aceite de girasol 1 cucharada de azúcar Ralladura de limón"
+  },
+  {
+    "title": "Empanada de tomate",
+    "page": 40,
+    "end": 40,
+    "cat": "entrantes",
+    "group": "Teresa",
+    "ingredientes": "Para una bandeja de horno; para menos, la mitad 2 vasos de leche 2 «casaos» de aceite de oliva, no colmados 1 vaso y medio de vino blanco Aproximadamente 1 kg de harina 2 cucharadas colmadas de pimentón dulce de la Vera 4 huevos duros y 1 cebolla grande 6 latas pequeñas de atún 1 bote y medio de tomate de medio kilo, o tomates naturales Clara de huevo para pintar"
+  },
+  {
+    "title": "Pelotas Teresa",
+    "page": 41,
+    "end": 41,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "½ kg de ternera ½ kg de pollo o pavo 1 blanco 1 longanizita Tocino con veta de jamón Ralladura y zumo de 1 limón 2 huevos y 1 puñado de piñones Ajos laminados y perejil Miga de pan de hogaza mojada en agua Canela, pimienta y clavo"
+  },
+  {
+    "title": "Cocido con pelotas",
+    "page": 42,
+    "end": 42,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "Para el cocido: apio, zanahoria y chirivía; patatas y boniato 300 g de garbanzos 500–600 g de carnes: pechuga de pollo o gallina, contramuslo y muslo de pollo, garreta o morcillo 1 hueso de espinazo o de tuétano, tocino y morcilla de cebolla Para las pelotas: unos 600 g para picar de ternera, cerdo, contramuslo de pollo, 4 higaditos, 2 longanizas rojas y 1 blanco Unos 500 g de miga de pan de 3 o 4 días Tocino, morcillas de cebolla, 3 huevos, sal, 3 ajos, perejil, limón y piñones"
+  },
+  {
+    "title": "Potaje de calabaza",
+    "page": 43,
+    "end": 43,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "2 o 3 trozos de calabaza 1 cebolla, 1 tomate y 1 pimiento rojo Ajos, laurel y vino blanco Aceite de oliva Patatas y judías verdes de garbanzos y unas pocas lentejas Sal, pimienta, comino y azafrán"
+  },
+  {
+    "title": "Caldo colorado con bacalao",
+    "page": 44,
+    "end": 44,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "200 g de bacalao en salazón 1 cebolla, 1 ñora y 1 tomate 2 alcachofas y 1 cabeza de ajos 1 kg de patatas 4 huevos Comino y poca sal"
+  },
+  {
+    "title": "Cordero al horno",
+    "page": 44,
+    "end": 44,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "1 kg de pierna de cordero Patatas, cebolla y ajos Alcachofas Sal, pimienta y vino blanco 2 vasitos de agua"
+  },
+  {
+    "title": "Migas de pan",
+    "page": 45,
+    "end": 45,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "1 pan de kilo de varios días 2 longanizas rojas 2 tiras de panceta 6 ajos secos y 1 ñora 2 patatas ½ litro de aceite Uvas para acompañar, opcional"
+  },
+  {
+    "title": "Arroz con conejo y caracoles",
+    "page": 46,
+    "end": 46,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "1 kg de conejo 200 ml de aceite 1 pimiento rojo y 1 cabeza de ajos 400 g de arroz y 800 ml de agua 100 g de garbanzos 1 tomate, sal y azafrán Caracoles"
+  },
+  {
+    "title": "Arroz de vigilia",
+    "page": 47,
+    "end": 47,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "150 g de legumbres: alubias, lentejas y garbanzos Nabo, chirivía y zanahoria Acelga y alcachofas Patata y boniato Sal y 1 cucharadita de pimentón Aceite de oliva Arroz y agua"
+  },
+  {
+    "title": "Arroz al horno",
+    "page": 48,
+    "end": 48,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "Sobras de cocido, si se tienen Morcilla, panceta y costillitas de cerdo Garbanzos, patata, tomate y ajos Aceite de oliva y sal 1 cucharadita de pimentón dulce 400 g de arroz y 800 ml de caldo Si no hay sobras: caldo de pollo con verduras"
+  },
+  {
+    "title": "Michirones",
+    "page": 49,
+    "end": 49,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "500 g de habas secas 100 g de jamón serrano en tacos 1 hueso de jamón serrano 100 g de chorizo Un poco de panceta o tocino Laurel y 1 cucharadita de pimentón dulce 2 guindillas Sal al gusto"
+  },
+  {
+    "title": "Estofado de pulpo",
+    "page": 50,
+    "end": 50,
+    "cat": "principales",
+    "group": "Teresa",
+    "ingredientes": "1 pulpo de algo más de 1 kg 1 cebolla grande y 1 kg de patatas Pimienta negra 6 dientes de ajo 1 vaso de vino blanco Aceite de oliva virgen Perejil y pimentón dulce 2 hojas de laurel Almendras picadas y sal al gusto"
+  },
+  {
+    "title": "Sopada",
+    "page": 51,
+    "end": 51,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "1 litro de leche 2 sobres de Flan del Niño Canela en rama y en polvo 1 corteza de limón 1 paquete de galletas Río 4 cucharadas de azúcar"
+  },
+  {
+    "title": "Plato ligero",
+    "page": 52,
+    "end": 52,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "Mona de Pascua o magdalenas bizcochadas 5 huevos 100 g de azúcar Leche y crema de licor Anís y canela"
+  },
+  {
+    "title": "Suflé",
+    "page": 53,
+    "end": 53,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "1 litro de leche 2 sobres de Flan del Chino 3 huevos Un chorrito de brandy 6 cucharadas de azúcar 10 cucharadas de azúcar para caramelizar Magdalenas"
+  },
+  {
+    "title": "Pan de higo",
+    "page": 53,
+    "end": 53,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "Higos secos Almendras Canela Matalahúva Harina de maíz"
+  },
+  {
+    "title": "Pastel de Teresa Zaplana",
+    "page": 54,
+    "end": 54,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "3 magdalenas en rodajas 1 litro de leche entera 1 paquete de preparado para flan con azúcar 1 chorro de coñac 2 yemas y 2 claras de huevo"
+  },
+  {
+    "title": "Tarta de galletas y chocolate",
+    "page": 55,
+    "end": 55,
+    "cat": "postres",
+    "group": "Teresa",
+    "ingredientes": "8 paquetes de galletas Río o tipo María 1 bote pequeño de leche condensada 2 tarrinas de Tulipán 4 yemas de huevo 12 cucharadas de azúcar 1 litro de leche 1 paquete de chocolate Valor de ½ kg Coco rallado, opcional; adornos al gusto"
+  },
+  {
+    "title": "Filetes de ternera en salsa",
+    "page": 58,
+    "end": 58,
+    "cat": "principales",
+    "group": "Carmen",
+    "ingredientes": "1 kg de filetes de ternera 100 g de harina de trigo 1 cebolla 2 zanahorias 2 dientes de ajo 1 pellizco de azafrán en hebras 200 ml de vino blanco 1 hoja de laurel Aceite de oliva virgen extra Sal y pimienta Agua"
+  },
+  {
+    "title": "Cocido con pelotas",
+    "page": 59,
+    "end": 59,
+    "cat": "principales",
+    "group": "Carmen",
+    "ingredientes": "Para el cocido: 500 g de pechuga de pollo; 100 g de panceta salada ibérica; 150 g de hueso de jamón; 230 g de codillo de cerdo; 1 nabo; 1 chirivía; 3 ramas de apio; 3 zanahorias; 1 patata por persona; 500 g de garbanzos cocidos; 3 hebras de azafrán. Para las pelotas: 200 g de pan duro remojado y escurrido; piñones; ¼ cucharadita de canela; ¼ cucharadita de nuez moscada; 1 cucharadita de sal en escamas; pimienta; 2 huevos L; ralladura de 1 limón; 2 dientes de ajo; perejil; 750 g de carne de ternera y cerdo; 250 g de pechuga de pavo o pollo; 1 blanco."
+  },
+  {
+    "title": "Patatas chafadas de Juse",
+    "page": 62,
+    "end": 62,
+    "cat": "entrantes",
+    "group": "Familia Verdú",
+    "ingredientes": "1 kg aproximadamente de patatas Aceite de oliva Tomillo Romero Pimentón dulce suave Sal y sal gorda o en escamas"
+  },
+  {
+    "title": "Lasaña «a mi manera»",
+    "page": 63,
+    "end": 64,
+    "cat": "principales",
+    "group": "Familia Verdú",
+    "ingredientes": "Placas de lasaña. Las que no necesitan precocción ahorran tiempo. Si son de hervir, sigue las instrucciones del paquete. Queso para gratinar. Para la boloñesa Para la bechamel Ternera y pollo picados, más o menos a partes iguales. El pollo hace la mezcla más suave. Verduras para un buen sofrito, lo que pida la nevera y el momento. 1 bote de tomate triturado y 1 o 2 cucharaditas de tomate concentrado. 1 pizca de bicarbonato para la acidez. ½ vaso de vino tinto. Mantequilla. Un chorrito de nata o leche. Mozzarella fresca o burrata. Sal y pimienta negra. 2 cucharadas de mantequilla. Un chorretón de aceite. 2–3 cucharadas de harina de trigo. ½ litro de leche, o algo más. Añádela poco a poco mientras remueves. Para esta lasaña queda mejor una bechamel ligera. Sal, pimienta y una pizca de nuez moscada. 63"
+  },
+  {
+    "title": "«Pollete» kebab",
+    "page": 65,
+    "end": 66,
+    "cat": "principales",
+    "group": "Familia Verdú",
+    "ingredientes": "Para el «pollete» kebab Pechuga de pollo troceada. Comino y cilantro. El cilantro divide a la humanidad, pero le da el rollo que busca la receta. Pimentón dulce, orégano, pimienta negra y sal. Ajo en polvo y cebolla en polvo. Un chorrito de aceite de oliva para que resbale todo bien. Para el montaje Tortilla o wrap, tostado previamente. Verduritas al gusto: hojas verdes, tomate y cebolla. Un extra de salsa al final si te apetece. Para la salsa blanca «fit» Kéfir o yogur («yogurcito falso»). Bastante ajo. Cilantro picado y un chorrete de limón. Sal, pimienta, un poco de aceite de oliva y un poquito de comino. Si le falta dulzor, un chorrito de agave, miel o sirope (opcional). 65"
+  },
+  {
+    "title": "Tomate con pimientos y bacalao de Encarna",
+    "page": 69,
+    "end": 69,
+    "cat": "entrantes",
+    "group": "Más recetas",
+    "ingredientes": "Tomate de bote tipo pera 50 g de azúcar por cada 1 kg de tomate Pimientos rojos asados Bacalao"
+  },
+  {
+    "title": "Ensalada de alcachofas de Encarna",
+    "page": 69,
+    "end": 69,
+    "cat": "entrantes",
+    "group": "Más recetas",
+    "ingredientes": "Alcachofas de bote, cortadas y bien escurridas Huevo duro Atún Mayonesa Pimienta Albahaca"
+  },
+  {
+    "title": "Arroz en costra",
+    "page": 70,
+    "end": 70,
+    "cat": "principales",
+    "group": "Más recetas",
+    "ingredientes": "Arroz y tomate 1 huevo por persona Pechuga de pollo en trozos Caldo de pollo con carcasa y hueso de jamón serrano 1 blanco, 1 longaniza blanca y 1 roja 1 morcilla de cebolla Garbanzos y colorante"
+  },
+  {
+    "title": "Espaldilla de ternera",
+    "page": 71,
+    "end": 71,
+    "cat": "principales",
+    "group": "Más recetas",
+    "ingredientes": "800 g de espaldilla de ternera 150 g de tocineta de cerdo 2 cebollas picadas y 3 puerros troceados 1 pizca de harina y otra de pimentón de la Vera ½ l de vino tinto joven Tomate frito y 1 puñado de guisantes Aceite de oliva, sal y pimienta"
+  },
+  {
+    "title": "Pularda rellena",
+    "page": 72,
+    "end": 72,
+    "cat": "principales",
+    "group": "Más recetas",
+    "ingredientes": "1 pularda o pollo relleno 2 puerros y 3 zanahorias medianas 2 ajos secos y 1 cebolla grande 1 tomate mediano y perejil 2 o 3 cucharadas de aceite de oliva virgen extra ½ vaso pequeño de coñac y ½ de vino blanco 1½ pastillas de caldo de pollo Sal y pimienta Hierbas provenzales y albahaca, opcionales"
+  },
+  {
+    "title": "Bizcocho de higos",
+    "page": 73,
+    "end": 73,
+    "cat": "postres",
+    "group": "Más recetas",
+    "ingredientes": "95 g de harina y canela en polvo 120 g de higos frescos 200 g de almendra molida 195 g de mantequilla en pomada 3 yemas, 2 claras y 1 huevo entero 30 g de leche 45 g de azúcar"
+  },
+  {
+    "title": "Tarta de queso de La Viña de Pilar",
+    "page": 74,
+    "end": 74,
+    "cat": "postres",
+    "group": "Más recetas",
+    "ingredientes": "1 kg de queso crema 200 cl de nata Harina: 1½ cucharadas o 30 g 7 huevos 400 g de azúcar Molde de 24–26 cm"
+  },
+  {
+    "title": "Pimientos asados con boquerones",
+    "page": 77,
+    "end": 77,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "1 pimiento rojo 1 pimiento verde Boquerones Aceite de oliva virgen extra Ajo Perejil"
+  },
+  {
+    "title": "Gazpacho verde",
+    "page": 78,
+    "end": 78,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "2 calabacines grandes · 100 g de rúcula · 100 g de nueces · 1 manojo de albahaca · 1 cebolla tierna pequeña · 25 ml de vinagre de Jerez · 100 ml de aceite de oliva virgen extra · Agua fría y sal"
+  },
+  {
+    "title": "Gazpacho de cerezas",
+    "page": 78,
+    "end": 78,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "½ kg de cerezas · 1 tomate rojo · 1 pimiento italiano · 1 trozo de pimiento morrón · ½ cebolla tierna · 1 diente de ajo · 1 rebanada de pan · Vinagre de vino tinto · Aceite de oliva y sal gorda · Agua, si se desea"
+  },
+  {
+    "title": "Gazpacho de sandía",
+    "page": 79,
+    "end": 79,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "500 g de sandía · 2 tomates maduros · ½ diente de ajo · ½ cebolla tierna pequeña · ½ pepino pelado y ¼ de pimiento rojo · 4 hojas de albahaca · 2 cucharadas de aceite de oliva · 3 cucharaditas de vinagre de manzana · ½ vaso de agua fría, sal y pimienta"
+  },
+  {
+    "title": "Ajoblanco con melón",
+    "page": 79,
+    "end": 79,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "150 g de almendras · 100 g de miga de pan · 300 g de melón · Aceite de oliva · Vinagre de Jerez · 1 ajo"
+  },
+  {
+    "title": "Pimientos de piquillo rellenos",
+    "page": 80,
+    "end": 80,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Pimientos de piquillo asados · Calamares, sepia o bacalao · Bechamel como para croquetas · Ajos en láminas · Un poco de azúcar · Salsa, si se desea"
+  },
+  {
+    "title": "Pan integral de espelta",
+    "page": 80,
+    "end": 80,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "500 g de harina integral de espelta · 7 g de levadura de panadería en polvo · 1 cucharadita de sal · 400 g de agua templada"
+  },
+  {
+    "title": "Causa limeña",
+    "page": 81,
+    "end": 81,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "2 patatas medianas 2 cucharadas de ají amarillo Zumo de ½ lima 1 lata de atún 1 huevo cocido 2 cucharadas de cebolla picada 2 cucharadas de mayonesa o al gusto 1 aguacate Sal y cilantro picado"
+  },
+  {
+    "title": "Crema de coliflor",
+    "page": 82,
+    "end": 82,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "1 coliflor 2 puerros 3 dientes de ajo Sal y pimienta Aceite de oliva virgen extra"
+  },
+  {
+    "title": "Ensalada «El Mercat»",
+    "page": 83,
+    "end": 83,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Lechugas variadas · Foie en dados o láminas · Queso de Burgos en dados · Mango en dados · Aceite de oliva · Vinagre de Módena o zumo de naranja · Miel"
+  },
+  {
+    "title": "Ensalada de brevas",
+    "page": 83,
+    "end": 83,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Lechuga · Brevas · Langostinos · Setas o champiñones · Aceite de oliva · Sal · Vinagre de Módena"
+  },
+  {
+    "title": "Pastel de boquerón",
+    "page": 84,
+    "end": 84,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Masa de hojaldre refrigerada · Boquerón fresco · Cebolla pochada con pimiento · Nuez moscada · Tomate frito"
+  },
+  {
+    "title": "Coca de mollitas",
+    "page": 84,
+    "end": 84,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Para la base: 300 g de harina, 150 ml de aceite, 100 ml de vino blanco, 1 cucharada de levadura química y 1 cucharada de sal; o una base de hojaldre. · Para las mollitas: 160 g de harina, 60 ml de aceite de oliva virgen extra y una pizca de sal."
+  },
+  {
+    "title": "Masa de coca de María",
+    "page": 85,
+    "end": 85,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "1 vaso de agua templada 1 vaso de aceite de girasol Sal Levadura prensada Harina de trigo, aproximadamente ½ kg Para cubrir: verduras o tomate con salchichas, sardinas o atún; mozzarella opcional"
+  },
+  {
+    "title": "Pastel de salmón y espinacas",
+    "page": 86,
+    "end": 86,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "4 huevos y 1 huevo cocido 250–300 g de hojas de espinacas Salmón Queso de untar Cebolla confitada Mantequilla"
+  },
+  {
+    "title": "Masa de empanada de Aurora",
+    "page": 87,
+    "end": 87,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "¾ de vaso de agua de aceite de oliva La misma medida de leche Harina, aproximadamente ¼ kg Relleno al gusto"
+  },
+  {
+    "title": "Ensalada de alubias",
+    "page": 88,
+    "end": 88,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Alubias blancas · Aguacate · Tomate · Sardinas de lata o caballa · Cebolla tierna · Para la vinagreta: sal, pimienta, aceite de oliva y vinagre"
+  },
+  {
+    "title": "Foie envuelto en cecina",
+    "page": 88,
+    "end": 88,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Foie · Cecina · Aceite de oliva · Queso parmesano"
+  },
+  {
+    "title": "Ceviche de langostinos",
+    "page": 89,
+    "end": 89,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Langostinos cocidos Cilantro Zumo de limón y naranja Cebolla morada Ajo machacado Aceite de oliva y sal"
+  },
+  {
+    "title": "Solomillos en escabeche",
+    "page": 90,
+    "end": 90,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "2 solomillos 1 vaso de agua de aceite de oliva 0,4° 1 vaso de vino de vinagre de manzana o Jerez 4 dientes de ajo 4 hojas pequeñas de laurel 15 granos de pimienta Romero o tomillo"
+  },
+  {
+    "title": "Atún en escabeche",
+    "page": 91,
+    "end": 91,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "Filetes gruesos de atún cortados en dados Cebolla: ½ del peso del atún Laurel y pimienta negra en grano Aceite de oliva Vinagre de manzana Vino blanco y un poco de agua"
+  },
+  {
+    "title": "Lomo de orza",
+    "page": 92,
+    "end": 92,
+    "cat": "entrantes",
+    "group": "Maribel",
+    "ingredientes": "1 kg de cinta de lomo en medallones gruesos 1 litro de aceite de oliva 4 dientes de ajo 1 cucharada de comino y 1 de orégano 4 clavos, pimentón dulce y 4 hojas de laurel Un chorro de vinagre y ½ vaso de vino blanco Sal y pimienta"
+  },
+  {
+    "title": "Mero con alioli",
+    "page": 93,
+    "end": 93,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Mero o pescado similar Aceite Ajo Nueces Miel"
+  },
+  {
+    "title": "Atún sashimi",
+    "page": 94,
+    "end": 94,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Atún · Salsa de soja · Aceite de oliva virgen extra · Sésamo"
+  },
+  {
+    "title": "Pollo de campo al horno",
+    "page": 94,
+    "end": 94,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "1 pollo de campo entero · 100 g de sal por cada litro de agua · Tomillo · Romero"
+  },
+  {
+    "title": "Marmitako",
+    "page": 95,
+    "end": 95,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "½ de atún o bonito 4 pimientos verdes 1 pimiento rojo 6 patatas 4 dientes de ajo 2 cebollas 1 puerro 3 rebanadas Tomate Vino blanco Brandy Aceite y sal"
+  },
+  {
+    "title": "Musaka de verduras asadas",
+    "page": 96,
+    "end": 96,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "1 berenjena mediana 1 calabacín 1 cebolla 1 pimiento rojo 1 ajo Aceite de oliva virgen Pimienta 1 huevo batido 150 g de yogur griego 2 tomates a trozos 30 g de queso feta"
+  },
+  {
+    "title": "Musaka de carne",
+    "page": 97,
+    "end": 97,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "1 kg de ternera y magro, y 2 blanquitos, todo picado 5 berenjenas en lonchas Bechamel con 1 litro de leche 4 cebollas 1 bote de tomate frito o pisto natural Ajo, perejil y 1 pimiento rojo Pimienta y un poco de comino"
+  },
+  {
+    "title": "Rodaballo estofado",
+    "page": 98,
+    "end": 98,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Rodaballo en trozos Cebolla Zanahoria 1 cucharada de harina Cerveza Caldo de pescado o marisco Sal"
+  },
+  {
+    "title": "Solomillos con azúcar",
+    "page": 99,
+    "end": 99,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Solomillos Azúcar 1 sobre de sopa de cebolla 1 lata de refresco de limón"
+  },
+  {
+    "title": "Solomillo relleno en hojaldre",
+    "page": 100,
+    "end": 100,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Solomillo de cerdo Sobrasada y dátiles Hojaldre y huevo 1 cebolla y vino tinto Redaño o aceite de oliva Sal y pimienta"
+  },
+  {
+    "title": "Solomillo con naranja y miel",
+    "page": 101,
+    "end": 101,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Solomillo Zumo de naranja Pimienta y sal 1 cucharada de aceite de oliva Mostaza y miel Espinacas, piñones y pasas"
+  },
+  {
+    "title": "Bacalao a la vizcaína",
+    "page": 102,
+    "end": 102,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Filetes de lomo de bacalao Aceite de oliva virgen extra Dientes de ajo en láminas Cocochas Opcional: gambas, almejas"
+  },
+  {
+    "title": "Pollo al curry",
+    "page": 103,
+    "end": 103,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "4 contramuslos de pollo deshuesados o 2 pechugas 2 manzanas reineta o Golden 2 cucharadas de curry 1 vaso de vino de Jerez 1 cucharada de harina 1 pastilla de caldo 125 ml de nata 125 ml de leche 1 cebolla pequeña Aceite"
+  },
+  {
+    "title": "Manitas de cerdo",
+    "page": 104,
+    "end": 104,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Manitas de cerdo Sal y pimentón dulce Tomate frito y cebolla picada Almendras fritas 3 dientes de ajo 2 rebanadas de pan frito Aceite de oliva y piñones"
+  },
+  {
+    "title": "Arroz con bogavante",
+    "page": 105,
+    "end": 105,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "½ kg de almejas o chirlas ½ kg de gambas o gambones 1 bogavante 1 cucharadita o cubito de salmorreta Arroz y agua para el caldo"
+  },
+  {
+    "title": "Pavo de Navidad",
+    "page": 106,
+    "end": 106,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "1 pavo de unos 4 kg 1 vaso de leche y 1 de caldo de pollo Higos secos macerados 12 horas en vino blanco Cebolla, ajo, foie gras y panceta 2 cucharadas de pan rallado Vino blanco, sal y pimienta Manteca o mantequilla con especias 20 cebollitas francesas Compota de manzana para acompañar"
+  },
+  {
+    "title": "Pastel de rape y merluza",
+    "page": 107,
+    "end": 107,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "2 colas de rape sin hueso ni espinas 1 merluza sin espinas Gambas Pan mojado en leche 4 huevos batidos Tomate frito Mantequilla y aceite de oliva Sal, pimienta y nuez moscada"
+  },
+  {
+    "title": "Puntillitas con pasas",
+    "page": 108,
+    "end": 108,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Puntillitas · Ajos tiernos · Cebolla rallada · Vino blanco · Pasas · Aceite de oliva virgen extra"
+  },
+  {
+    "title": "Migas de pan",
+    "page": 108,
+    "end": 108,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "500 g de pan blanco duro · 250 ml de agua y una pizca de sal · 150–200 ml de aceite de oliva · 6–8 dientes de ajo · 150–200 g de panceta fresca en dados · 2–3 chorizos · 1 cucharadita de pimentón dulce · Uvas o huevos fritos para acompañar"
+  },
+  {
+    "title": "Sepia con canela",
+    "page": 109,
+    "end": 109,
+    "cat": "principales",
+    "group": "Maribel",
+    "ingredientes": "Sepia en trozos Canela en rama Vino blanco Cebolla rallada Azafrán"
+  },
+  {
+    "title": "Bizcocho tradicional",
+    "page": 110,
+    "end": 110,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "4 huevos · 200 g de harina o 3 envases de yogur de harina · 200 g de azúcar o 2 envases de azúcar · 100 g de aceite o 1 envase de aceite · 1 yogur · 1 sobre de levadura química · Ralladura de limón · Sal"
+  },
+  {
+    "title": "Bizcocho de yogur",
+    "page": 110,
+    "end": 110,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "4 huevos · 3 medidas de yogur de harina · 1 yogur de limón · 2 medidas de yogur de azúcar · 1 sobre de levadura química · 1 medida de aceite de girasol o de oliva · Ralladura de limón · Opcional: agua, azúcar y naranja para el almíbar"
+  },
+  {
+    "title": "Bizcocho de zanahoria",
+    "page": 111,
+    "end": 111,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "4 huevos 200 g de azúcar 250 g de zanahorias peladas 7 g de levadura 125 ml de aceite de oliva o girasol 200 g de harina"
+  },
+  {
+    "title": "Bizcocho con fresas",
+    "page": 112,
+    "end": 112,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "250 g de harina 125 g de fresas 250 g de azúcar 90 g de mantequilla 3 huevos 1 yogur de fresa 1 sobre de levadura 1 pizca de sal Para decorar: azúcar glas y fresas"
+  },
+  {
+    "title": "Flan de café",
+    "page": 113,
+    "end": 113,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "1 litro de nata para montar 1 sobre de preparado para flan de 8 raciones 3 cucharadas de café soluble o 1 vaso de 200 ml de café 2 cucharadas de azúcar"
+  },
+  {
+    "title": "Helado de turrón",
+    "page": 113,
+    "end": 113,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "680 g de leche entera 1 cucharada de maicena 136 g de azúcar 180 g de turrón de Jijona"
+  },
+  {
+    "title": "Helado de limón de Flory",
+    "page": 114,
+    "end": 114,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "4 limones · 1 bote de leche condensada · 2 botes de leche semidesnatada"
+  },
+  {
+    "title": "Cordiales de Fina",
+    "page": 114,
+    "end": 114,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "375 g de almendra molida fina · ¼ kg de azúcar · 1 vaso de agua · 2 huevos medianos · 1 cucharada de mistela · Cabello de ángel · Obleas"
+  },
+  {
+    "title": "Arroz con leche",
+    "page": 115,
+    "end": 115,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "1,5 litros de leche 130 g de arroz 115 g de azúcar Vainilla Canela en rama Cáscara de naranja y de limón"
+  },
+  {
+    "title": "Mousse de melocotón",
+    "page": 116,
+    "end": 116,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "700 g de melocotones 150 g de azúcar glas 1 limón pelado y sin pepitas ½ bote de leche evaporada 1 clara de huevo"
+  },
+  {
+    "title": "Tarta de la abuela",
+    "page": 117,
+    "end": 117,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "400 g de galletas rectangulares o cuadradas · 330 g de chocolate de repostería · 100 g de mantequilla en pomada · 20 g de azúcar · 2 huevos · 120 g de agua · 300 ml de leche · 1 cucharadita de esencia de vainilla"
+  },
+  {
+    "title": "Tarta cremosa de turrón",
+    "page": 117,
+    "end": 117,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "1 tableta de turrón · 2 tarrinas de queso de untar · 4 huevos · 5 cucharadas de azúcar blanco · 1 cucharada de harina de maíz · 200 ml de nata para montar"
+  },
+  {
+    "title": "Tiramisú",
+    "page": 118,
+    "end": 118,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "2 tarrinas de mascarpone de 250 g 4 huevos o nata para montar Azúcar: la nota indica 40 g por huevo Galletas o bizcochos Café Chocolate puro rallado"
+  },
+  {
+    "title": "Tiramisú de panettone",
+    "page": 119,
+    "end": 119,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "200 g de panettone de chocolate 75 g de azúcar 3 tazas de café 250 g de mascarpone 2 huevos Cacao puro en polvo"
+  },
+  {
+    "title": "Monas o toñas",
+    "page": 120,
+    "end": 120,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "130 g de azúcar y piel de 1 limón 3 huevos 75 g de aceite de oliva suave 80 g de leche 40 g de levadura fresca 500 g de harina de fuerza Para el almíbar: 150 g de agua y 150 g de azúcar"
+  },
+  {
+    "title": "Torta de manzana",
+    "page": 121,
+    "end": 121,
+    "cat": "postres",
+    "group": "Maribel",
+    "ingredientes": "1 copa de coñac 1 huevo 4 manzanas peladas ½ sobre de levadura química ¾ de tarrina de margarina 10 cucharadas de azúcar 8 cucharadas de harina 3 o 4 manzanas en láminas para adornar"
+  }
+]

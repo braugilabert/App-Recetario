@@ -20,6 +20,7 @@ function read(key,fallback){try{const value=localStorage.getItem(key);return val
 function save(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
 let storedFavorites=read('recetas-favoritos',[]);
 let favorites=new Set(Array.isArray(storedFavorites)?storedFavorites:[]);
+const oldCostra=JSON.stringify(['Arroz con costra',70,'principales']),newCostra=JSON.stringify(['Arroz en costra',70,'principales']);if(favorites.delete(oldCostra)){favorites.add(newCostra);save('recetas-favoritos',[...favorites])}
 const recipeKey=r=>JSON.stringify([r.title,r.page,r.cat]);
 function render(){
  document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('active',b.dataset.c===cat));
