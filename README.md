@@ -6,7 +6,13 @@ Recetario familiar en formato **PWA (Progressive Web App)**, adaptado a móvil, 
 
 Así se ve la aplicación al consultar los entrantes:
 
-<img src="previsualizaciones/app-entrantes.png" alt="Vista de la aplicación con el buscador y la lista de entrantes" width="420">
+**Vista de ordenador**
+
+<img src="previsualizaciones/app-entrantes.png" alt="Vista de ordenador del recetario con búsqueda, favoritos y lista de entrantes" width="800">
+
+**Vista de móvil**
+
+<img src="previsualizaciones/app-movil.png" alt="Vista móvil del recetario con búsqueda, favoritos y lista de entrantes" width="360">
 
 [Abre el recetario](https://braugilabert.github.io/App-Recetario/)
 
