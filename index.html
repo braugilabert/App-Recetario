@@ -95,7 +95,10 @@ function readPersonal(){
 let personalRecipes=readPersonal();
 const recipeKey=r=>r.id?'personal:'+r.id:JSON.stringify([r.title,r.page,r.cat]);
 const mode=$('#mode'), search=$('#q'), authorSelect=$('#author');
-const authorOf=recipe=>recipe.author||recipe.group;
+function authorOf(recipe){
+ const name=recipe.author||recipe.group||'';
+ return norm(name.trim().replace(/\s+/g,' '))==='teresa zaplana'?'Teresa':name;
+}
 function loadAuthors(){
  const selected=authorSelect.value;
  authorSelect.options.length=1;
@@ -160,7 +163,7 @@ function render(){
 }
 function recipeText(recipe){
  const ingredients=recipe.ingredients.map((item,index)=>`${index+1}. ${item}`).join('\n');
- return `${recipe.title}\nCategoría: ${categoryNames[recipe.cat]}\nAutor/a: ${recipe.author}\n\nIngredientes\n${ingredients}\n\nPreparación\n${recipe.preparation}`;
+ return `${recipe.title}\nCategoría: ${categoryNames[recipe.cat]}\nAutor/a: ${authorOf(recipe)}\n\nIngredientes\n${ingredients}\n\nPreparación\n${recipe.preparation}`;
 }
 function openRecipe(recipe){
  const viewer=$('#viewer'), box=$('#sheets');
@@ -172,7 +175,7 @@ function openRecipe(recipe){
   const detail=document.createElement('article');
   detail.className='personal-detail';
   const metadata=document.createElement('p');
-  metadata.textContent=categoryNames[recipe.cat]+' · '+recipe.author;
+  metadata.textContent=categoryNames[recipe.cat]+' · '+authorOf(recipe);
   const ingredientTitle=document.createElement('h3');
   ingredientTitle.textContent='Ingredientes';
   const ingredients=document.createElement('ol');
@@ -216,7 +219,7 @@ function renderPersonal(){
   button.className='item';
   button.textContent=recipe.title;
   const metadata=document.createElement('small');
-  metadata.textContent=categoryNames[recipe.cat]+' · '+recipe.author;
+  metadata.textContent=categoryNames[recipe.cat]+' · '+authorOf(recipe);
   button.append(metadata);
   button.onclick=()=>openRecipe(recipe);
   list.append(button);
@@ -316,5 +319,26 @@ installButton.onclick=async()=>{
  installMessage.textContent=apple?'Pulsa Compartir (el cuadrado con la flecha) y después «Añadir a pantalla de inicio». Confirma con «Añadir». Si no ves la opción, abre esta página en Safari.':'En Android, abre el menú del navegador (⋮) y elige «Instalar aplicación» o «Añadir a pantalla de inicio». En ordenador, busca la opción de instalación en el menú o la barra de direcciones.';
  installHelp.hidden=!installHelp.hidden;installButton.setAttribute('aria-expanded',String(!installHelp.hidden));
 };
-if('serviceWorker'in navigator){let updating=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(updating)location.reload()});navigator.serviceWorker.register('sw.js').then(reg=>{function showUpdate(){if(reg.waiting&&navigator.serviceWorker.controller)$('#update-notice').hidden=false}showUpdate();reg.addEventListener('updatefound',()=>{const worker=reg.installing;if(worker)worker.addEventListener('statechange',()=>{if(worker.state==='installed')showUpdate()})});$('#update-button').onclick=()=>{if(reg.waiting){updating=true;reg.waiting.postMessage({type:'SKIP_WAITING'})}};reg.update().catch(()=>{})}).catch(()=>{})}
+if('serviceWorker'in navigator){
+ const serviceWorker=navigator.serviceWorker;
+ const notice=$('#update-notice');
+ let refreshing=false;
+ const hadController=!!serviceWorker.controller;
+ serviceWorker.addEventListener('controllerchange',()=>{
+  if(refreshing)location.reload();
+  else if(hadController)notice.hidden=false;
+ });
+ serviceWorker.register('sw.js',{updateViaCache:'none'}).then(registration=>{
+  if(registration.waiting&&hadController)notice.hidden=false;
+  $('#update-button').onclick=()=>{
+   if(registration.waiting){
+    refreshing=true;
+    registration.waiting.postMessage({type:'SKIP_WAITING'});
+   }else{
+    location.reload();
+   }
+  };
+  registration.update().catch(()=>{});
+ }).catch(()=>{});
+}
 </script></body></html>
