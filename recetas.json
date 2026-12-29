@@ -173,7 +173,8 @@
     "end": 29,
     "cat": "entrantes",
     "group": "Almansa",
-    "ingredientes": "Patatas Cebolla frita Queso"
+    "ingredientes": "Patatas Cebolla frita Queso",
+    "author": "Tía Gracia"
   },
   {
     "title": "Flan de huevo de tía Maruja",
@@ -181,7 +182,8 @@
     "end": 30,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "½ l de leche 4 huevos 4 cucharadas soperas de azúcar"
+    "ingredientes": "½ l de leche 4 huevos 4 cucharadas soperas de azúcar",
+    "author": "Tía Maruja"
   },
   {
     "title": "Pudin de manzanas de tía Gracia",
@@ -189,7 +191,8 @@
     "end": 31,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "Pan del día anterior en rebanadas muy finas 2 manzanas 5 huevos ½ l de leche Azúcar tostada y un poco de agua"
+    "ingredientes": "Pan del día anterior en rebanadas muy finas 2 manzanas 5 huevos ½ l de leche Azúcar tostada y un poco de agua",
+    "author": "Tía Gracia"
   },
   {
     "title": "Buñuelos de la prima Paqui",
@@ -197,7 +200,8 @@
     "end": 32,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "250 g de leche 100 g de mantequilla 1 cucharadita de sal 1 pizca de azúcar 160 g de harina 4 huevos 1 cucharadita de polvo de hornear Aceite para freír"
+    "ingredientes": "250 g de leche 100 g de mantequilla 1 cucharadita de sal 1 pizca de azúcar 160 g de harina 4 huevos 1 cucharadita de polvo de hornear Aceite para freír",
+    "author": "Paqui"
   },
   {
     "title": "Sorbete de limón de Paqui",
@@ -205,7 +209,8 @@
     "end": 33,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "Hielo Piel de 1 limón 1 botella de cava 375 g de leche condensada, retirando 1 cucharada sopera 3 yogures naturales"
+    "ingredientes": "Hielo Piel de 1 limón 1 botella de cava 375 g de leche condensada, retirando 1 cucharada sopera 3 yogures naturales",
+    "author": "Paqui"
   },
   {
     "title": "Tortas de calabaza de tía Gracia",
@@ -213,7 +218,8 @@
     "end": 34,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "Calabaza asada Azúcar: ½ del peso de la calabaza Aceite: ¼ del peso de la calabaza Ralladura de limón Harina, la que admita"
+    "ingredientes": "Calabaza asada Azúcar: ½ del peso de la calabaza Aceite: ¼ del peso de la calabaza Ralladura de limón Harina, la que admita",
+    "author": "Tía Gracia"
   },
   {
     "title": "Bizcocho de tía Gracia",
@@ -221,7 +227,8 @@
     "end": 35,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "3 huevos 1 taza de azúcar 1 taza de harina 1 gaseosa"
+    "ingredientes": "3 huevos 1 taza de azúcar 1 taza de harina 1 gaseosa",
+    "author": "Tía Gracia"
   },
   {
     "title": "Magdalenas de tía Pepita",
@@ -229,7 +236,8 @@
     "end": 36,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "1 docena de huevos ½ de aceite ½ kg de harina 3 sobres de gaseosa Ralladura de limón ½ kg de azúcar"
+    "ingredientes": "1 docena de huevos ½ de aceite ½ kg de harina 3 sobres de gaseosa Ralladura de limón ½ kg de azúcar",
+    "author": "Tía Pepita"
   },
   {
     "title": "Rollos de vino de tía Gracia",
@@ -237,7 +245,8 @@
     "end": 37,
     "cat": "postres",
     "group": "Almansa",
-    "ingredientes": "1 vasito de vino blanco 2 vasitos de aceite de girasol 1 cucharada de azúcar Ralladura de limón"
+    "ingredientes": "1 vasito de vino blanco 2 vasitos de aceite de girasol 1 cucharada de azúcar Ralladura de limón",
+    "author": "Tía Gracia"
   },
   {
     "title": "Empanada de tomate",
@@ -373,7 +382,8 @@
     "end": 54,
     "cat": "postres",
     "group": "Teresa",
-    "ingredientes": "3 magdalenas en rodajas 1 litro de leche entera 1 paquete de preparado para flan con azúcar 1 chorro de coñac 2 yemas y 2 claras de huevo"
+    "ingredientes": "3 magdalenas en rodajas 1 litro de leche entera 1 paquete de preparado para flan con azúcar 1 chorro de coñac 2 yemas y 2 claras de huevo",
+    "author": "Teresa Zaplana"
   },
   {
     "title": "Tarta de galletas y chocolate",
@@ -405,7 +415,8 @@
     "end": 62,
     "cat": "entrantes",
     "group": "Familia Verdú",
-    "ingredientes": "1 kg aproximadamente de patatas Aceite de oliva Tomillo Romero Pimentón dulce suave Sal y sal gorda o en escamas"
+    "ingredientes": "1 kg aproximadamente de patatas Aceite de oliva Tomillo Romero Pimentón dulce suave Sal y sal gorda o en escamas",
+    "author": "Juse"
   },
   {
     "title": "Lasaña «a mi manera»",
@@ -413,7 +424,8 @@
     "end": 64,
     "cat": "principales",
     "group": "Familia Verdú",
-    "ingredientes": "Placas de lasaña. Las que no necesitan precocción ahorran tiempo. Si son de hervir, sigue las instrucciones del paquete. Queso para gratinar. Para la boloñesa Para la bechamel Ternera y pollo picados, más o menos a partes iguales. El pollo hace la mezcla más suave. Verduras para un buen sofrito, lo que pida la nevera y el momento. 1 bote de tomate triturado y 1 o 2 cucharaditas de tomate concentrado. 1 pizca de bicarbonato para la acidez. ½ vaso de vino tinto. Mantequilla. Un chorrito de nata o leche. Mozzarella fresca o burrata. Sal y pimienta negra. 2 cucharadas de mantequilla. Un chorretón de aceite. 2–3 cucharadas de harina de trigo. ½ litro de leche, o algo más. Añádela poco a poco mientras remueves. Para esta lasaña queda mejor una bechamel ligera. Sal, pimienta y una pizca de nuez moscada. 63"
+    "ingredientes": "Placas de lasaña. Las que no necesitan precocción ahorran tiempo. Si son de hervir, sigue las instrucciones del paquete. Queso para gratinar. Para la boloñesa Para la bechamel Ternera y pollo picados, más o menos a partes iguales. El pollo hace la mezcla más suave. Verduras para un buen sofrito, lo que pida la nevera y el momento. 1 bote de tomate triturado y 1 o 2 cucharaditas de tomate concentrado. 1 pizca de bicarbonato para la acidez. ½ vaso de vino tinto. Mantequilla. Un chorrito de nata o leche. Mozzarella fresca o burrata. Sal y pimienta negra. 2 cucharadas de mantequilla. Un chorretón de aceite. 2–3 cucharadas de harina de trigo. ½ litro de leche, o algo más. Añádela poco a poco mientras remueves. Para esta lasaña queda mejor una bechamel ligera. Sal, pimienta y una pizca de nuez moscada. 63",
+    "author": "Belencita"
   },
   {
     "title": "«Pollete» kebab",
@@ -421,7 +433,8 @@
     "end": 66,
     "cat": "principales",
     "group": "Familia Verdú",
-    "ingredientes": "Para el «pollete» kebab Pechuga de pollo troceada. Comino y cilantro. El cilantro divide a la humanidad, pero le da el rollo que busca la receta. Pimentón dulce, orégano, pimienta negra y sal. Ajo en polvo y cebolla en polvo. Un chorrito de aceite de oliva para que resbale todo bien. Para el montaje Tortilla o wrap, tostado previamente. Verduritas al gusto: hojas verdes, tomate y cebolla. Un extra de salsa al final si te apetece. Para la salsa blanca «fit» Kéfir o yogur («yogurcito falso»). Bastante ajo. Cilantro picado y un chorrete de limón. Sal, pimienta, un poco de aceite de oliva y un poquito de comino. Si le falta dulzor, un chorrito de agave, miel o sirope (opcional). 65"
+    "ingredientes": "Para el «pollete» kebab Pechuga de pollo troceada. Comino y cilantro. El cilantro divide a la humanidad, pero le da el rollo que busca la receta. Pimentón dulce, orégano, pimienta negra y sal. Ajo en polvo y cebolla en polvo. Un chorrito de aceite de oliva para que resbale todo bien. Para el montaje Tortilla o wrap, tostado previamente. Verduritas al gusto: hojas verdes, tomate y cebolla. Un extra de salsa al final si te apetece. Para la salsa blanca «fit» Kéfir o yogur («yogurcito falso»). Bastante ajo. Cilantro picado y un chorrete de limón. Sal, pimienta, un poco de aceite de oliva y un poquito de comino. Si le falta dulzor, un chorrito de agave, miel o sirope (opcional). 65",
+    "author": "Gonzalo"
   },
   {
     "title": "Tomate con pimientos y bacalao de Encarna",
@@ -429,7 +442,8 @@
     "end": 69,
     "cat": "entrantes",
     "group": "Más recetas",
-    "ingredientes": "Tomate de bote tipo pera 50 g de azúcar por cada 1 kg de tomate Pimientos rojos asados Bacalao"
+    "ingredientes": "Tomate de bote tipo pera 50 g de azúcar por cada 1 kg de tomate Pimientos rojos asados Bacalao",
+    "author": "Encarna"
   },
   {
     "title": "Ensalada de alcachofas de Encarna",
@@ -437,7 +451,8 @@
     "end": 69,
     "cat": "entrantes",
     "group": "Más recetas",
-    "ingredientes": "Alcachofas de bote, cortadas y bien escurridas Huevo duro Atún Mayonesa Pimienta Albahaca"
+    "ingredientes": "Alcachofas de bote, cortadas y bien escurridas Huevo duro Atún Mayonesa Pimienta Albahaca",
+    "author": "Encarna"
   },
   {
     "title": "Arroz en costra",
@@ -477,7 +492,8 @@
     "end": 74,
     "cat": "postres",
     "group": "Más recetas",
-    "ingredientes": "1 kg de queso crema 200 cl de nata Harina: 1½ cucharadas o 30 g 7 huevos 400 g de azúcar Molde de 24–26 cm"
+    "ingredientes": "1 kg de queso crema 200 cl de nata Harina: 1½ cucharadas o 30 g 7 huevos 400 g de azúcar Molde de 24–26 cm",
+    "author": "Pilar"
   },
   {
     "title": "Pimientos asados con boquerones",
@@ -589,7 +605,8 @@
     "end": 85,
     "cat": "entrantes",
     "group": "Maribel",
-    "ingredientes": "1 vaso de agua templada 1 vaso de aceite de girasol Sal Levadura prensada Harina de trigo, aproximadamente ½ kg Para cubrir: verduras o tomate con salchichas, sardinas o atún; mozzarella opcional"
+    "ingredientes": "1 vaso de agua templada 1 vaso de aceite de girasol Sal Levadura prensada Harina de trigo, aproximadamente ½ kg Para cubrir: verduras o tomate con salchichas, sardinas o atún; mozzarella opcional",
+    "author": "María"
   },
   {
     "title": "Pastel de salmón y espinacas",
@@ -605,7 +622,8 @@
     "end": 87,
     "cat": "entrantes",
     "group": "Maribel",
-    "ingredientes": "¾ de vaso de agua de aceite de oliva La misma medida de leche Harina, aproximadamente ¼ kg Relleno al gusto"
+    "ingredientes": "¾ de vaso de agua de aceite de oliva La misma medida de leche Harina, aproximadamente ¼ kg Relleno al gusto",
+    "author": "Aurora"
   },
   {
     "title": "Ensalada de alubias",
@@ -861,7 +879,8 @@
     "end": 114,
     "cat": "postres",
     "group": "Maribel",
-    "ingredientes": "4 limones · 1 bote de leche condensada · 2 botes de leche semidesnatada"
+    "ingredientes": "4 limones · 1 bote de leche condensada · 2 botes de leche semidesnatada",
+    "author": "Flory"
   },
   {
     "title": "Cordiales de Fina",
@@ -869,7 +888,8 @@
     "end": 114,
     "cat": "postres",
     "group": "Maribel",
-    "ingredientes": "375 g de almendra molida fina · ¼ kg de azúcar · 1 vaso de agua · 2 huevos medianos · 1 cucharada de mistela · Cabello de ángel · Obleas"
+    "ingredientes": "375 g de almendra molida fina · ¼ kg de azúcar · 1 vaso de agua · 2 huevos medianos · 1 cucharada de mistela · Cabello de ángel · Obleas",
+    "author": "Fina"
   },
   {
     "title": "Arroz con leche",

@@ -17,10 +17,10 @@
 ## Qué puedes hacer
 
 - **Explorar 117 recetas** de entrantes, platos principales y postres, o elegir **Todas** para buscar en el recetario completo.
-- **Buscar por nombre, ingredientes o autor/a**, sin preocuparte por las tildes o las mayúsculas. Para combinar ingredientes, escríbelos separados por comas, por ejemplo `pollo, arroz`; se mostrarán las recetas que contengan todos.
-- **Guardar favoritos** con la estrella y mostrarlos con el filtro **Solo favoritos**. También puedes ordenar las recetas alfabéticamente.
+- **Buscar por nombre, ingredientes o autor/a**. Elige el nombre en el desplegable de autoría. La búsqueda por nombre e ingredientes admite palabras sin tildes. Para combinar ingredientes, escríbelos separados por comas, por ejemplo `pollo, arroz`; se mostrarán las recetas que contengan todos.
+- **Guardar favoritos** con la estrella y mostrarlos con el filtro **Favoritos**. También puedes ordenar las recetas alfabéticamente.
 - **Leer las páginas del libro** y ampliarlas con los controles de la receta. El nivel de ampliación se recuerda para la próxima vez.
-- **Elegir la vista Móvil o Escritorio** desde la propia aplicación. En un teléfono, la vista de escritorio muestra más columnas con los elementos más pequeños. En teléfonos se inicia siempre en Móvil; en pantallas mayores se recuerda la elección.
+- **Vista adaptable**. La app muestra una columna en móviles y amplía la lista en pantallas de escritorio o al solicitar el sitio de escritorio desde el navegador.
 - **Instalar la aplicación** y consultar el contenido sin conexión después de que se haya descargado en la caché del navegador.
 
 Al entrar aparece una breve bienvenida inspirada en la portada del libro. Desaparece automáticamente y se omite si el dispositivo tiene activada la preferencia de movimiento reducido.
