@@ -19,13 +19,15 @@
 - **Explorar 117 recetas** de entrantes, platos principales y postres, o elegir **Todas** para buscar en el recetario completo.
 - **Buscar por nombre, ingredientes o autor/a**. Elige el nombre en el desplegable de autoría. La búsqueda por nombre e ingredientes admite palabras sin tildes. Para combinar ingredientes, escríbelos separados por comas, por ejemplo `pollo, arroz`; se mostrarán las recetas que contengan todos.
 - **Guardar favoritos** con la estrella y mostrarlos con el filtro **Favoritos**. También puedes ordenar las recetas alfabéticamente.
+- **Descargar los PDF de Belén y Maribel** desde la pestaña **Recetario**.
+- **Escribir recetas en Mis recetas**. Guarda el nombre, la autoría, la categoría, los ingredientes y la preparación. Podrás buscarlas en ese navegador y compartir el texto por WhatsApp para proponer su incorporación al recetario familiar.
 - **Leer las páginas del libro** y ampliarlas con los controles de la receta. El nivel de ampliación se recuerda para la próxima vez.
 - **Vista adaptable**. La app muestra una columna en móviles y amplía la lista en pantallas de escritorio o al solicitar el sitio de escritorio desde el navegador.
 - **Instalar la aplicación** y consultar el contenido sin conexión después de que se haya descargado en la caché del navegador.
 
 Al entrar aparece una breve bienvenida inspirada en la portada del libro. Desaparece automáticamente y se omite si el dispositivo tiene activada la preferencia de movimiento reducido.
 
-Los favoritos y las preferencias se guardan en el navegador o dispositivo donde se utilizan; no se sincronizan entre dispositivos. Borrar los datos del sitio puede eliminarlos.
+Los favoritos, las recetas personales y las preferencias se guardan en el navegador donde se utilizan. Borrar los datos del sitio puede eliminarlos.
 
 ## Instalar en el móvil
 
